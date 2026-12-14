@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.11.07",
+  "version": "2026.12.14",
   "sources": [
     {
       "id": "anihyou-tag-labels",
@@ -11,38 +11,38 @@
     },
     {
       "id": "bangumi-data",
-      "revision": "94ea82be75d9e617c7970bb0fd0670ae5c60e53d",
-      "url": "https://github.com/bangumi-data/bangumi-data/tree/94ea82be75d9e617c7970bb0fd0670ae5c60e53d",
+      "revision": "111b53de5a5848552bb87ee8cd3f5229317e5fd4",
+      "url": "https://github.com/bangumi-data/bangumi-data/tree/111b53de5a5848552bb87ee8cd3f5229317e5fd4",
       "license": "CC-BY-4.0",
-      "sha256": "c21466156d528eea24f2b32c7b36c9ec11273801037efdc698eccf3a475a893f"
+      "sha256": "9ef8475160005bff56011d514a86b7eee3729976857560a69cb9a030197ba242"
     },
     {
       "id": "soruly-anilist-chinese",
-      "revision": "913bb1dcd8f65aac18199d8ee6819f703596658a",
-      "url": "https://github.com/soruly/anilist-chinese/tree/913bb1dcd8f65aac18199d8ee6819f703596658a",
+      "revision": "d8db6c4fbb008a78545545af551295795e79074e",
+      "url": "https://github.com/soruly/anilist-chinese/tree/d8db6c4fbb008a78545545af551295795e79074e",
       "license": "MIT",
-      "sha256": "95860c98e796f5ae3a9e224224e80858c1caa1ceb549a5a715072be6cc23f3cc"
+      "sha256": "b0c04b34ae44407615a3be5a7f484fb6610a4874caa6b4ae936229f01f2383dc"
     },
     {
       "id": "wikidata-p11227",
-      "revision": "2026-11-05T01:58:00.471973+00:00:ec7de43b3e22773fad90b6653edda1624962ca6bc89a17ca960401ba48627d61",
+      "revision": "2026-12-14T19:14:58.363772+00:00:b69295c0d4136820383e473a8beb0267ea678a491a675ccb3168b65e8bed6537",
       "url": "https://www.wikidata.org/wiki/Property:P11227",
       "license": "CC0-1.0",
-      "sha256": "ec7de43b3e22773fad90b6653edda1624962ca6bc89a17ca960401ba48627d61"
+      "sha256": "b69295c0d4136820383e473a8beb0267ea678a491a675ccb3168b65e8bed6537"
     },
     {
       "id": "wikidata-p11736",
-      "revision": "2026-11-05T01:59:31.780107+00:00:7a79c3e35ede479b780c235a4e8f6f6a7f5d6a3ea991225e04d175ee52e63e73",
+      "revision": "2026-12-14T19:14:58.363772+00:00:11acad7f92fafdf0cfaee856bb0aa54455a8413837dbb01c88b86c148715f2b9",
       "url": "https://www.wikidata.org/wiki/Property:P11736",
       "license": "CC0-1.0",
-      "sha256": "7a79c3e35ede479b780c235a4e8f6f6a7f5d6a3ea991225e04d175ee52e63e73"
+      "sha256": "11acad7f92fafdf0cfaee856bb0aa54455a8413837dbb01c88b86c148715f2b9"
     },
     {
       "id": "wikidata-p8731",
-      "revision": "2026-11-05T02:01:03.367135+00:00:a255f54cd7973a4cc4a35a8dc892ae09b03ac841505bec7bb96a0117c9239ce0",
+      "revision": "2026-12-14T19:14:58.363772+00:00:58b1c9f9b2d4dce578717eee8fa65c2ed68151eb9b327d411c89d2be37590cde",
       "url": "https://www.wikidata.org/wiki/Property:P8731",
       "license": "CC0-1.0",
-      "sha256": "a255f54cd7973a4cc4a35a8dc892ae09b03ac841505bec7bb96a0117c9239ce0"
+      "sha256": "58b1c9f9b2d4dce578717eee8fa65c2ed68151eb9b327d411c89d2be37590cde"
     }
   ],
   "records": [
@@ -1786,6 +1786,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 2063
+      },
+      "displayName": "\u9633\u5b50\u00b7\u5229\u7279\u7eb3",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 2064
       },
       "displayName": "\u4e54\u62c9\u53ef\u5c14\u00b7\u5bc6\u4f5b\u683c",
@@ -1873,6 +1883,16 @@
         "id": 2169
       },
       "displayName": "\u6cc9\u6b64\u65b9",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 2171
+      },
+      "displayName": "\u67ca\u955c",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -2366,6 +2386,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 3217
+      },
+      "displayName": "\u8482\u96c5\u00b7\u8d6b\u4e3d\u8d1d\u513f",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 3262
       },
       "displayName": "\u6cd5\u65af\u7279VIII\u4e16",
@@ -2379,6 +2409,26 @@
         "id": 3331
       },
       "displayName": "\u9a6c\u6b47\u5c14\u00b7D\u00b7\u6c40\u5947",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 3359
+      },
+      "displayName": "\u6842\u8a00\u53f6",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 3360
+      },
+      "displayName": "\u897f\u56ed\u5bfa\u4e16\u754c",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -2428,7 +2478,7 @@
         "kind": "CHARACTER",
         "id": 3585
       },
-      "displayName": "\u68a6\u539f\u5e0c",
+      "displayName": "\u68a6\u539f\u671b",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -2481,6 +2531,16 @@
         "id": 3891
       },
       "displayName": "\u76ae\u5361\u4e18",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 3909
+      },
+      "displayName": "\u6076\u9b54\u517d",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -2700,6 +2760,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 4830
+      },
+      "displayName": "\u6625\u65e5\u91ce\u4e3d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 4832
       },
       "displayName": "\u79cb\u5143\u5c0f\u753a",
@@ -2743,6 +2813,36 @@
         "id": 4950
       },
       "displayName": "\u4e9a\u53e4\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 4951
+      },
+      "displayName": "\u52a0\u5965\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 4952
+      },
+      "displayName": "\u62c9\u62c9\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 4953
+      },
+      "displayName": "\u730e\u9e70\u517d",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -3142,6 +3242,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 6680
+      },
+      "displayName": "\u866b\u866b\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 6688
       },
       "displayName": "\u82e5\u5c9b\u6d25\u5065",
@@ -3282,6 +3392,16 @@
       "aliases": [
         "\u733f\u98de\u65e5\u65a9"
       ],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 7598
+      },
+      "displayName": "\u72d0\u72f8\u517d",
+      "aliases": [],
       "sourceId": "wikidata-p11736"
     },
     {
@@ -3438,6 +3558,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 8762
+      },
+      "displayName": "\u57fa\u5c14\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 8873
       },
       "displayName": "\u4e0d\u77e5\u706b\u821e",
@@ -3511,6 +3641,16 @@
         "id": 9188
       },
       "displayName": "\u827e\u7433\u00b7\u827e\u5fb7\u52d2",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 9284
+      },
+      "displayName": "\u542f\u793a\u5f55\u517d",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -3728,6 +3868,36 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 10229
+      },
+      "displayName": "\u5965\u7c73\u52a0\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 10230
+      },
+      "displayName": "\u516c\u7235\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 10234
+      },
+      "displayName": "\u591a\u8def\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 10284
       },
       "displayName": "\u4e00\u5802\u96f6",
@@ -3781,6 +3951,16 @@
         "id": 10753
       },
       "displayName": "\u51e4\u00b7\u6751\u96e8",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 10825
+      },
+      "displayName": "\u718a\u4ed4\u517d",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -4120,6 +4300,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 20630
+      },
+      "displayName": "\u95ee\u7b54\u517d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 20795
       },
       "displayName": "\u68b5",
@@ -4195,6 +4385,16 @@
         "id": 24891
       },
       "displayName": "\u742a\u9732\u8bfa",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 26540
+      },
+      "displayName": "\u6ce2\u9ad8\u517d",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -4506,6 +4706,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 42038
+      },
+      "displayName": "\u8d64\u53f8\u5f81\u5341\u90ce",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 43411
       },
       "displayName": "\u8c03\u8fb9\u4e9a\u5b50",
@@ -4561,6 +4771,16 @@
         "id": 47177
       },
       "displayName": "\u9c8d\u6bd4\u00b7\u8f9b\u683c",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 51347
+      },
+      "displayName": "\u59ec\u5c9b\u6731\u4e43",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -4788,6 +5008,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 88032
+      },
+      "displayName": "\u9999\u98ce\u667a\u4e43",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 88350
       },
       "displayName": "\u6d1b\u742a\u5e0c\u00b7\u7c73\u683c\u8def\u8fea\u4e9a",
@@ -4980,6 +5210,56 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 124380
+      },
+      "displayName": "\u5e7f",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 124382
+      },
+      "displayName": "\u8393",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 124383
+      },
+      "displayName": "\u4e94\u90ce",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 124388
+      },
+      "displayName": "\u90c1\u4e43",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 124389
+      },
+      "displayName": "\u6ee1",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 124513
       },
       "displayName": "\u5361\u7279\u8389\u827e\u5c14\u00b7\u96f7\u987f",
@@ -5160,6 +5440,56 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 127584
+      },
+      "displayName": "\u5185\u6d77\u5c06",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 127585
+      },
+      "displayName": "\u5b9d\u591a\u516d\u82b1",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 127587
+      },
+      "displayName": "\u65b0\u6761\u831c",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 127588
+      },
+      "displayName": "\u54cd\u88d5\u592a",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 127590
+      },
+      "displayName": "\u73bb\u62c9",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 127651
       },
       "displayName": "\u5915\u96fe",
@@ -5220,9 +5550,29 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 130082
+      },
+      "displayName": "\u4f01\u4e1a",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 131750
       },
       "displayName": "\u65f6\u4e43\u7a7a",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 132280
+      },
+      "displayName": "\u83b2",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -5253,6 +5603,16 @@
         "id": 133676
       },
       "displayName": "\u559c\u591a\u5ddd\u6d77\u68a6",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 133678
+      },
+      "displayName": "\u4e94\u6761\u65b0\u83dc",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -5495,6 +5855,16 @@
         "id": 154224
       },
       "displayName": "\u4e03\u6d77\u9ebb\u7f8e",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 154584
+      },
+      "displayName": "\u7f57\u5c0f\u9ed1",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -5892,6 +6262,26 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 191665
+      },
+      "displayName": "\u67ef\u83b1",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 192783
+      },
+      "displayName": "\u5c71\u57ce\u604b",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 193218
       },
       "displayName": "\u5e02\u5ddd\u9999\u83dc",
@@ -5905,6 +6295,26 @@
         "id": 196592
       },
       "displayName": "\u6b27\u529b\u9a6c\u961f\u957f",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 198384
+      },
+      "displayName": "\u6c34\u57ce\u96ea\u98ce",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 200013
+      },
+      "displayName": "\u7a7a",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -5975,6 +6385,26 @@
         "id": 203217
       },
       "displayName": "\u8d64\u5742\u7f8e\u806a",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 203317
+      },
+      "displayName": "\u6d3e\u8499",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 204374
+      },
+      "displayName": "\u591a\u6258\u96f7",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -6125,6 +6555,36 @@
         "id": 209681
       },
       "displayName": "\u4e03\u4e03",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 209682
+      },
+      "displayName": "\u8367",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 209686
+      },
+      "displayName": "\u949f\u79bb",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 209687
+      },
+      "displayName": "\u8fbe\u8fbe\u5229\u4e9a",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -6326,6 +6786,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 214515
+      },
+      "displayName": "\u7f57\u5c0f\u767d",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 219734
       },
       "displayName": "\u8d5b\u4e3d\u827e",
@@ -6359,6 +6829,36 @@
         "id": 223350
       },
       "displayName": "\u83b1\u838e",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 230873
+      },
+      "displayName": "\u516b\u5948\u89c1\u674f\u83dc",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 230877
+      },
+      "displayName": "\u70e7\u76d0\u67e0\u6aac",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 233410
+      },
+      "displayName": "\u7518\u96e8",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -6679,6 +7179,16 @@
         "id": 273552
       },
       "displayName": "\u6a31\u82b1\u6842\u51a0",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 276358
+      },
+      "displayName": "\u534e\u6cd5\u7433",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -7226,6 +7736,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 309164
+      },
+      "displayName": "\u74e6\u5c14\u7279\u00b7\u6768",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 311897
       },
       "displayName": "\u73af",
@@ -7299,6 +7819,16 @@
         "id": 315338
       },
       "displayName": "\u4e8c\u9636\u5802\u6625\u5e0c",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 315735
+      },
+      "displayName": "\u666f\u5143",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -7479,6 +8009,66 @@
         "id": 344566
       },
       "displayName": "\u94c3\u4e4b\u5bab\u8389\u8389\u7eb1",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 349493
+      },
+      "displayName": "\u6d41\u8424",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 350172
+      },
+      "displayName": "\u963f\u857e\u5947\u8bfa",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 350174
+      },
+      "displayName": "\u76ae\u8036\u7f57",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 350179
+      },
+      "displayName": "\u5203",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 350298
+      },
+      "displayName": "\u5361\u8299\u5361",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 350482
+      },
+      "displayName": "\u5361\u76ae\u5854\u8bfa",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -7946,9 +8536,39 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 383393
+      },
+      "displayName": "\u95f2\u4e91",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 383394
+      },
+      "displayName": "\u7533\u9e64",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 385666
       },
       "displayName": "\u9752\u7af9\u56de\u5fc6",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 386544
+      },
+      "displayName": "\u90a3\u7ef4\u83b1\u7279",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -8066,6 +8686,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "CHARACTER",
+        "id": 395880
+      },
+      "displayName": "\u8c0b\u52c7\u517c\u5907",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
         "id": 402268
       },
       "displayName": "\u5188\u90e8\u548c\u79cb",
@@ -8109,6 +8739,46 @@
         "id": 402272
       },
       "displayName": "\u732a\u4e0a\u806a\u8389",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 406259
+      },
+      "displayName": "\u6851\u591a\u6d85",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 406261
+      },
+      "displayName": "\u6f58\u5854\u7f57\u6d85",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 406262
+      },
+      "displayName": "\u5e2d\u8bfa\u62c9",
+      "aliases": [],
+      "sourceId": "wikidata-p11736"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "CHARACTER",
+        "id": 406264
+      },
+      "displayName": "\u963f\u5170\u30fb\u5409\u7ea6\u4e39",
       "aliases": [],
       "sourceId": "wikidata-p11736"
     },
@@ -12985,7 +13655,8 @@
         "\u4e07\u82b1\u7b52\u4e4b\u661f",
         "\u661f\u68a6\u7f8e\u5c11\u5973",
         "\u5361\u83b1\u591a\u4e4b\u661f",
-        "\u30ab\u30ec\u30a4\u30c9\u30b9\u30bf\u30fc"
+        "\u30ab\u30ec\u30a4\u30c9\u30b9\u30bf\u30fc",
+        "Kaleido Star"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -30023,6 +30694,19 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 2593
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u4e00\u7ae0 \u4fef\u77b0\u98ce\u666f",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u4e00\u7ae0 \u4fef\u77b0\u98a8\u666f"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 2594
       },
       "displayName": "\u94a2\u7434\u4e4b\u68ee",
@@ -30365,7 +31049,8 @@
       },
       "displayName": "\u54c6\u5566A\u68a6\uff1a\u5927\u96c4\u4e0e\u9f99\u4e4b\u9a91\u58eb",
       "aliases": [
-        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u7adc\u306e\u9a0e\u58eb"
+        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u7adc\u306e\u9a0e\u58eb",
+        "\u96fb\u5f71 \u54c6\u5566A\u5922 \u5927\u96c4\u8207\u6050\u9f8d\u9a0e\u58eb"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -30459,7 +31144,8 @@
       },
       "displayName": "\u54c6\u5566A\u68a6\uff1a\u5927\u96c4\u4e0e\u94c1\u4eba\u5175\u56e2",
       "aliases": [
-        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u9244\u4eba\u5175\u56e3"
+        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u3068\u9244\u4eba\u5175\u56e3",
+        "\u96fb\u5f71 \u54c6\u5566A\u5922 \u5927\u96c4\u8207\u9435\u4eba\u5175\u5718"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -30513,7 +31199,8 @@
       },
       "displayName": "\u54c6\u5566A\u68a6\uff1a\u5927\u96c4\u7684\u5b87\u5b99\u5c0f\u6218\u4e89",
       "aliases": [
-        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u306e\u5b87\u5b99\u5c0f\u6226\u4e89"
+        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u306e\u5b87\u5b99\u5c0f\u6226\u4e89",
+        "\u96fb\u5f71 \u54c6\u5566A\u5922 \u5927\u96c4\u8207\u5b87\u5b99\u5c0f\u6230\u722d"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -30554,7 +31241,8 @@
       },
       "displayName": "\u54c6\u5566A\u68a6\uff1a\u5927\u96c4\u7684\u9b54\u754c\u5927\u5192\u9669",
       "aliases": [
-        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u306e\u9b54\u754c\u5927\u5192\u967a"
+        "\u30c9\u30e9\u3048\u3082\u3093 \u306e\u3073\u592a\u306e\u9b54\u754c\u5927\u5192\u967a",
+        "\u96fb\u5f71 \u54c6\u5566A\u5922 \u5927\u96c4\u5728\u9b54\u754c\u5927\u5192\u96aa"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -35574,6 +36262,32 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 3782
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u4e8c\u7ae0 \u6740\u4eba\u8003\u5bdf\uff08\u524d\uff09",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u4e8c\u7ae0 \u6bba\u4eba\u8003\u5bdf(\u524d)"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 3783
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u4e09\u7ae0 \u75db\u89c9\u6b8b\u7559",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u4e09\u7ae0 \u75db\u899a\u6b8b\u7559"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 3784
       },
       "displayName": "\u65b0\u4e16\u7eaa\u798f\u97f3\u6218\u58eb\u5267\u573a\u7248\uff1a\u7834",
@@ -37197,6 +37911,32 @@
         "\u81f4\u547d\u7d2b\u7f57\u5170 \u7f16\u53f7044",
         "\u30a6\u30eb\u30c8\u30e9\u30f4\u30a1\u30a4\u30aa\u30ec\u30c3\u30c8 \u30b3\u30fc\u30c9044",
         "Ultraviolet Code:044"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 4280
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u56db\u7ae0 \u4f3d\u84dd\u4e4b\u6d1e",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u56db\u7ae0 \u4f3d\u85cd\u306e\u6d1e"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 4282
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u4e94\u7ae0 \u77db\u76fe\u87ba\u65cb",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u4e94\u7ae0 \u77db\u76fe\u87ba\u65cb"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -39650,6 +40390,32 @@
       "aliases": [
         "\u65b0\u67ab\u53f6\u9547\u7269\u8bed \u68d5\u6988\u9547\u7bc7",
         "\u65b0\u30e1\u30a4\u30d7\u30eb\u30bf\u30a6\u30f3\u7269\u8a9e \u30d1\u30fc\u30e0\u30bf\u30a6\u30f3\u7de8"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 5204
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u516d\u7ae0 \u5fd8\u5374\u5f55\u97f3",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u516d\u7ae0 \u5fd8\u5374\u9332\u97f3"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 5205
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7b2c\u4e03\u7ae0 \u6740\u4eba\u8003\u5bdf\uff08\u540e\uff09",
+      "aliases": [
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7b2c\u4e03\u7ae0 \u6bba\u4eba\u8003\u5bdf(\u5f8c)"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -43385,6 +44151,22 @@
       "aliases": [
         "10th\u30a2\u30cb\u30d0\u30fc\u30b5\u30ea\u30fc \u5287\u5834\u7248 \u904a\u2606\u622f\u2606\u738b \u301c\u8d85\u878d\u5408!\u6642\u7a7a\u3092\u8d8a\u3048\u305f\u7d46\u301c",
         "\u904a\u6232\u738b \uff5e\u8d85\u878d\u5408\uff01\u8d85\u8d8a\u6642\u7a7a\u7684\u7f88\u7d46\uff5e"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 6954
+      },
+      "displayName": "\u5267\u573a\u7248 \u7a7a\u4e4b\u5883\u754c \u7ec8\u7ae0 \u7a7a\u4e4b\u5883\u754c",
+      "aliases": [
+        "\u5267\u573a\u7248\u300c\u7a7a\u4e4b\u5883\u754c\u300d\u7ec8\u7ae0\uff0f\u7a7a\u4e4b\u5883\u754c",
+        "\u7a7a\u4e4b\u5883\u754c\u6700\u7ec8\u7ae0",
+        "\u7a7a\u4e4b\u5883\u754c-\u5883\u754c\u5f0f",
+        "\u5287\u5834\u7248 \u7a7a\u306e\u5883\u754c \u7d42\u7ae0 \u7a7a\u306e\u5883\u754c"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -55214,7 +55996,8 @@
       },
       "displayName": "\u5934\u6587\u5b57D Fifth Stage",
       "aliases": [
-        "\u982d\u6587\u5b57D Fifth Stage"
+        "\u982d\u6587\u5b57D Fifth Stage",
+        "\u982d\u6587\u5b57 D 5th stage"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -55573,7 +56356,9 @@
       },
       "displayName": "\u94f6\u9b42' \u5ef6\u957f\u6218",
       "aliases": [
-        "\u9280\u9b42' \u5ef6\u9577\u6226"
+        "\u9280\u9b42' \u5ef6\u9577\u6226",
+        "Gintama' Enchousen",
+        "\u9280\u9b42' \u5ef6\u9577\u6230"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -59416,7 +60201,8 @@
       },
       "displayName": "\u5934\u6587\u5b57D Final Stage",
       "aliases": [
-        "\u982d\u6587\u5b57D Final Stage"
+        "\u982d\u6587\u5b57D Final Stage",
+        "\u982d\u6587\u5b57 D Final stage"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -64274,7 +65060,8 @@
         "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend1 -\u899a\u9192-",
         "Initial D the Movie (Legend 1)",
         "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend1 -\u89ba\u9192-",
-        "\u982d\u6587\u5b57D Legend1 -\u89ba\u9192-"
+        "\u982d\u6587\u5b57D Legend1 -\u89ba\u9192-",
+        "\u982d\u6587\u5b57 D Legend1 -\u89ba\u9192-"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -65580,7 +66367,8 @@
       },
       "displayName": "\u5934\u6587\u5b57D Legend2 -\u6597\u8d70-",
       "aliases": [
-        "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend2 -\u95d8\u8d70-"
+        "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend2 -\u95d8\u8d70-",
+        "\u982d\u6587\u5b57 D Legend2 -\u9b25\u8d70-"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -65677,7 +66465,7 @@
         "\u9280\u9b42 \u7b2c3\u671f",
         "\u94f6\u9b42 \u7b2c\u4e09\u5b63",
         "\u9280\u9b42\u309c",
-        "Gintama"
+        "Gintama Maru"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -67136,7 +67924,8 @@
       "aliases": [
         "\u5c11\u5e74\u602a\u533b\u9ed1\u6770\u514b",
         "\u30e4\u30f3\u30b0 \u30d6\u30e9\u30c3\u30af\u30fb\u30b8\u30e3\u30c3\u30af",
-        "Young Black Jack"
+        "Young Black Jack",
+        "\u9752\u5e74\u9ed1\u5091\u514b"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -68079,7 +68868,8 @@
       },
       "displayName": "\u5934\u6587\u5b57D Legend3 -\u68a6\u73b0-",
       "aliases": [
-        "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend3 -\u5922\u73fe-"
+        "\u65b0\u5287\u5834\u7248 \u982d\u6587\u5b57D Legend3 -\u5922\u73fe-",
+        "\u982d\u6587\u5b57 D Legend3 -\u5922\u73fe-"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -74639,6 +75429,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 30624
+      },
+      "displayName": "\u53cc\u661f\u8bb0",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 30649
       },
       "displayName": "\u795e\u67aa\u5c11\u5973",
@@ -74807,6 +75608,17 @@
         "id": 30729
       },
       "displayName": "\u827e\u739b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 30732
+      },
+      "displayName": "\u611f\u5e94\u5c11\u5e74EIJI",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -75097,6 +75909,17 @@
         "id": 30894
       },
       "displayName": "\u5341\u5b57\u67b6\u4e0e\u5438\u8840\u9b3c",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 30905
+      },
+      "displayName": "\u5927\u58f0\u53eb\u51fa\u6765\uff01",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -75589,6 +76412,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 31213
+      },
+      "displayName": "\u6b20\u91d1\u60c5\u4eba",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 31218
       },
       "displayName": "\u6597\u724c\u4f20\u8bf4",
@@ -75897,6 +76731,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 31501
+      },
+      "displayName": "\u601d\u6625\u671f\u8bf1\u60d1",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 31506
       },
       "displayName": "\u7802\u65f6\u8ba1",
@@ -76128,6 +76973,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 31723
+      },
+      "displayName": "\u8d85\u517d\u4f20\u8bf4",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 31728
       },
       "displayName": "\u9b54\u6cd5\u7f8e\u5c11\u5973",
@@ -76317,6 +77173,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 32146
+      },
+      "displayName": "\u7231\u7684\u6728\u8393\u5bee",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 32156
       },
       "displayName": "\u8f89\u591c\u59ec",
@@ -76484,6 +77351,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 32949
+      },
+      "displayName": "\u6076\u9b54\u516c\u4e3b in BOX",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 32970
       },
       "displayName": "\u8c46\u82bd\u5c0f\u6587",
@@ -76596,6 +77474,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 33083
+      },
+      "displayName": "\u51c9\u5bab\u6625\u65e5\u7cfb\u5217",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 33097
       },
       "displayName": "\u6211\u8981\u4e0a\u592a\u7a7a",
@@ -76687,6 +77576,17 @@
         "id": 33407
       },
       "displayName": "\u68a6\u5e7b\u6551\u4e16\u4e3b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 33446
+      },
+      "displayName": "\u5382\u5546\u975e\u6b63\u5f0f \u521d\u97f3Mix",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -76849,6 +77749,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 33778
+      },
+      "displayName": "\u5c0f\u54a9\u7684\u7ba1\u5bb6",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 33807
       },
       "displayName": "\u5341\u4e8c\u56fd\u8bb0",
@@ -76992,6 +77903,39 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 34031
+      },
+      "displayName": "\u4fa0\u4e49\u5c11\u5e74\u738b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 34077
+      },
+      "displayName": "\u7231\u7531\u771f\u7531",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 34093
+      },
+      "displayName": "\u540c\u6816\u5973\u5b50\u5bee",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 34096
       },
       "displayName": "\u52a8\u7269\u6a2a\u753a",
@@ -77071,6 +78015,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 34243
+      },
+      "displayName": "Pride \u8fc8\u5411\u8363\u8000\u4e4b\u8def",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 34244
       },
       "displayName": "\u6709\u95f2\u4ff1\u4e50\u90e8",
@@ -77082,9 +78037,44 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 34254
+      },
+      "displayName": "\u4e00\u4e2a\u597d\u4eba",
+      "aliases": [
+        "\u4e00\u4e2a\u597d\u4eba (\u65e5\u5287)"
+      ],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 34258
+      },
+      "displayName": "\u4e0e\u5149\u540c\u884c",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 34328
       },
       "displayName": "\u5730\u4e0a\u6700\u5f3a\u65b0\u5a18",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 34374
+      },
+      "displayName": "\u4e00\u51fb\u5fc5\u6d3b",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -77258,6 +78248,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 35098
+      },
+      "displayName": "\u5907\u957f\u70ad",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 35115
       },
       "displayName": "\u5b87\u5b99\u6d77\u8d3c\u54c8\u6d1b\u514b\u8239\u957f",
@@ -77384,6 +78385,17 @@
         "id": 35598
       },
       "displayName": "\u68d2\u7403\u72c2\u60f3\u66f2",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 35602
+      },
+      "displayName": "\u91ce\u6027\u4e4b\u58f0",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -77524,6 +78536,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 35764
+      },
+      "displayName": "\u6559\u8230ASTRO",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 35806
       },
       "displayName": "\u75af\u72c2\u602a\u533b\u8299\u5170",
@@ -77590,6 +78613,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 36238
+      },
+      "displayName": "\u706b\u7bad\u4eba",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 36324
       },
       "displayName": "\u4f0a\u91cc\u91ce\u7684\u5929\u7a7a\u3001UFO\u7684\u590f\u5929",
@@ -77634,6 +78668,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 36910
+      },
+      "displayName": "D-LIVE!!",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 36979
       },
       "displayName": "\u5f02\u56fd\u8ff7\u5bab\u7684\u5341\u5b57\u8def\u53e3",
@@ -77648,6 +78693,17 @@
         "id": 36986
       },
       "displayName": "\u5c0f\u7ea2\u8c46",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 37086
+      },
+      "displayName": "\u827e\u8389\u68ee",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -77744,9 +78800,42 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 37366
+      },
+      "displayName": "\u771f\u591c\u4e2d\u7684Kiss",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 37418
+      },
+      "displayName": "\u5352\u4e1aM\uff5e\u5b66\u751f\u4f1a\u957f\u7684\u534e\u4e3d\u9634\u8c0b\uff5e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 37429
       },
       "displayName": "\u5bfb\u795e\u7684\u65c5\u9014",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 37446
+      },
+      "displayName": "\u63b0\u63b0\u6f14\u5267\u793e",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -77769,6 +78858,17 @@
         "id": 37482
       },
       "displayName": "\u5c11\u5e74\u72af\u4e4b\u4e03\u4eba",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 37487
+      },
+      "displayName": "Little Jumper",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -77867,6 +78967,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 37857
+      },
+      "displayName": "\u795e\u5947\u5b9d\u8d1d \u94bb\u77f3\u00b7\u73cd\u73e0\u7bc7",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 37887
       },
       "displayName": "\u7f8e\u98df\u730e\u4ebaTORIKO",
@@ -77933,6 +79044,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 38296
+      },
+      "displayName": "\u871c\u684317",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 38298
       },
       "displayName": "\u56db\u9a71\u5144\u5f1f",
@@ -77988,6 +79110,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 38593
+      },
+      "displayName": "\u9ed1\u91d1\u4e11\u5c9b\u541b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 38600
       },
       "displayName": "\u6597\u7403\u513f\u5f39\u5e73",
@@ -78035,6 +79168,28 @@
         "id": 38878
       },
       "displayName": "\u9ed1\u5854\u5229\u4e9a Axis Powers",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 38900
+      },
+      "displayName": "\u652f\u914d\u8005\u7684\u9ec4\u660f TWILIGHT OF THE DARK MASTER",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 38930
+      },
+      "displayName": "\u5e78\u8fd0\u8d85\u4eba",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -78133,6 +79288,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 39702
+      },
+      "displayName": "\u9b3c\u9a84",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 39797
       },
       "displayName": "\u5999\u624b\u5c0f\u53a8\u5e08",
@@ -78147,6 +79313,28 @@
         "id": 39821
       },
       "displayName": "\u4e3a\u98df\u9f99\u5c11\u7237",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 39848
+      },
+      "displayName": "\u5b88\u62a4\u4e4b\u5fc3\u308f\uff5e\u3042\u3063\u3077!",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 39880
+      },
+      "displayName": "\u6bcf\u65e5\u6674\u5929\uff01",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -78301,6 +79489,17 @@
         "id": 40617
       },
       "displayName": "\u732b\u795e\u516b\u767e\u4e07",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 40734
+      },
+      "displayName": "\u82b1\u5e73\u706b\u7bad\u70ae",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -78724,6 +79923,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 42385
+      },
+      "displayName": "\u4e9a\u5386\u5c71\u5927ALEXANDRITE",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 42565
       },
       "displayName": "\u6deb\u517d\u5b66\u56ed",
@@ -78760,6 +79970,17 @@
         "id": 42643
       },
       "displayName": "\u98de\u5929\u5c11\u5973\u732a",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 42646
+      },
+      "displayName": "\u7075\u5f02\u730e\u4eba",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -79091,6 +80312,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 44361
+      },
+      "displayName": "\u6b22\u8fce\u6765\u5230\u82e5\u53f6\u5e84",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 44573
       },
       "displayName": "\u9e26\u5929\u72d7\u5361\u5e03\u90fd",
@@ -79146,9 +80378,31 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 44818
+      },
+      "displayName": "\u5929\u72d7\u7684\u5973\u513f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 44871
       },
       "displayName": "\u7075\u80fd\u5c01\u9b54\u5e08",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 44901
+      },
+      "displayName": "\u94c3\u91cc\u9ad8\u6821\u4e66\u9053\u90e8",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -79193,6 +80447,17 @@
         "id": 45088
       },
       "displayName": "\u98ce\u4e91\u7206\u5f39\u5a18",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 45107
+      },
+      "displayName": "\u6211\u53ea\u662f\u8fd8\u6ca1\u6709\u5168\u529b\u4ee5\u8d74",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -79248,6 +80513,17 @@
         "id": 45469
       },
       "displayName": "\u732b\u613f\u4e09\u89d2\u604b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 45530
+      },
+      "displayName": "\u6a31\u6843\u5c0f\u4e38\u5b50",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -79502,6 +80778,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 47828
+      },
+      "displayName": "\u519c\u60c5\u82b3\u5fc3",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 47904
       },
       "displayName": "\u6d77\u6708\u59ec",
@@ -79560,6 +80847,17 @@
         "id": 48083
       },
       "displayName": "\u8001\u5e08\u7684\u65f6\u95f4",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 48109
+      },
+      "displayName": "\u6765\u6765\u732b",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -79700,6 +80998,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 49315
+      },
+      "displayName": "\u95ea\u7535\u5341\u4e00\u4eba\u7cfb\u5217",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 49348
       },
       "displayName": "\u91ce\u72fc\u5927\u795e",
@@ -79744,9 +81053,42 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 49863
+      },
+      "displayName": "\u65b0\u5bbf\u5929\u9e45",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 50130
+      },
+      "displayName": "JESUS",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 50147
       },
       "displayName": "\u4e39\u7279\u4e3d\u5b89\u7684\u4e66\u67b6",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 50173
+      },
+      "displayName": "\u773c\u955c\u5973\u53cb",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -80032,6 +81374,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 52290
+      },
+      "displayName": "\u841d\u8389\u59ca\u59b9\u82b1",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 52504
       },
       "displayName": "\u72ac\u795e\uff01",
@@ -80257,6 +81610,17 @@
         "id": 53529
       },
       "displayName": "\u8acb\u52ff\u8f49\u53f0!",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 53659
+      },
+      "displayName": "\u897f\u74dc\u76ae\u5148\u751f",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -80533,6 +81897,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 55165
+      },
+      "displayName": "\u94a2\u4e4b\u5973",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 55197
       },
       "displayName": "C\u00b3 -\u9b54\u5e7b\u4e09\u6b21\u65b9-",
@@ -80547,6 +81922,17 @@
         "id": 55210
       },
       "displayName": "\u5929\u9b54\u9ed1\u5154",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 55322
+      },
+      "displayName": "\u5341\u4e5d\u5c81\u4e8c\u5341\u4e00\u5c81",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -80591,6 +81977,28 @@
         "id": 55878
       },
       "displayName": "\u6de1\u5c9b\u767e\u666f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 55925
+      },
+      "displayName": "Yes! \u5149\u4e4b\u7f8e\u5c11\u59735",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 55926
+      },
+      "displayName": "Yes! \u5149\u4e4b\u7f8e\u5c11\u59735 GoGo!",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -80922,6 +82330,28 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 62831
+      },
+      "displayName": "\u68fa\u59ec\u5609\u4f9d\u5361",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 63623
+      },
+      "displayName": "\u5999\u9f84\u5973\u5927\u4ea8",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 63671
       },
       "displayName": "\u7ec8\u7109\u7684\u5e74\u4ee3\u8bb0",
@@ -80936,6 +82366,17 @@
         "id": 64127
       },
       "displayName": "\u9b54\u6cd5\u79d1\u9ad8\u4e2d\u7684\u52a3\u7b49\u751f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 64169
+      },
+      "displayName": "\u4fe1\u957f\u534f\u594f\u66f2",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -81164,6 +82605,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 70019
+      },
+      "displayName": "\u5bae\u6cb3\u5bb6\u7684\u7a7a\u8179",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 70171
       },
       "displayName": "\u6211\u7684\u9752\u6625\u604b\u7231\u7269\u8bed\u679c\u7136\u6709\u95ee\u9898\u3002",
@@ -81222,6 +82674,17 @@
         "id": 72161
       },
       "displayName": "\u516b\u767e\u516b\u753a\u8868\u88cf \u5316\u599d\u5e2b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 72177
+      },
+      "displayName": "\u5927\u8033\u9f20",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -81343,6 +82806,17 @@
         "id": 75221
       },
       "displayName": "HUNGRY JOKER \u9965\u997f\u5c0f\u4e11",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 75275
+      },
+      "displayName": "\u72c2\u91ce\u5c11\u5973",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -82015,6 +83489,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 85986
+      },
+      "displayName": "\u4ed9\u9006",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 86014
       },
       "displayName": "\u5723\u5251\u4f7f\u7684\u7981\u5492\u548f\u5531",
@@ -82304,6 +83789,17 @@
         "id": 86432
       },
       "displayName": "\u4e0d\u6b63\u7ecf\u7684\u9b54\u672f\u8bb2\u5e08\u4e0e\u7981\u5fcc\u6559\u5178",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 86452
+      },
+      "displayName": "\u8f6e\u56de\u7684\u82b1\u74e3",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -83219,6 +84715,28 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 89773
+      },
+      "displayName": "\u5c4c\u7d72\u9a91\u58eb",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 90067
+      },
+      "displayName": "SH@PPLE",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 90130
       },
       "displayName": "\u8f7b\u5c0f\u8bf4\u793e",
@@ -83285,6 +84803,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 91766
+      },
+      "displayName": "\u5eb6\u52a1\u4e8c\u8bfe",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 91893
       },
       "displayName": "\u5e78\u8179\u6d82\u9e26",
@@ -83311,6 +84840,19 @@
       },
       "displayName": "\u65ad\u7ae0\u7684\u683c\u6797",
       "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 92200
+      },
+      "displayName": "\u5999\u624b\u5c0f\u795e\u53a8\u6606\u5e03",
+      "aliases": [
+        "OH!\u6211\u7684\u6d77\u5e26"
+      ],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
     },
@@ -83406,6 +84948,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 94418
+      },
+      "displayName": "LSD\uff5e\u957f\u8dd1\u7f8e\u7709\uff5e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 94846
       },
       "displayName": "\u5e7c\u5973\u6218\u8bb0",
@@ -83461,6 +85014,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 95579
+      },
+      "displayName": "\u732b\u539f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 95706
       },
       "displayName": "\u70b8\u732a\u6392DJ\u626c\u592a\u90ce",
@@ -83472,9 +85036,31 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 95859
+      },
+      "displayName": "\u64c2\u53f0\u738b\u8005",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 95888
       },
       "displayName": "\u5185\u9601\u6743\u529b\u72af\u7f6a\u5f3a\u5236\u53d6\u7f14\u5b98 \u8d22\u524d\u4e08\u592a\u90ce",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 95902
+      },
+      "displayName": "\u98a0\u7c38\u7e41\u661f\u8def",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -83552,6 +85138,17 @@
         "id": 96754
       },
       "displayName": "\u5927\u6b63\u5904\u5973\u5fa1\u4f3d\u8bdd",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 96763
+      },
+      "displayName": "\u30d1\u30ba\u30eb 48\u6642\u9593\u6226\u4e89",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -84609,7 +86206,8 @@
       },
       "displayName": "\u94f6\u9b42.",
       "aliases": [
-        "\u9280\u9b42."
+        "\u9280\u9b42.",
+        "Gintama Period"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -88161,7 +89759,9 @@
       },
       "displayName": "\u64c5\u957f\u6349\u5f04\u7684\u9ad8\u6728\u540c\u5b66",
       "aliases": [
-        "\u304b\u3089\u304b\u3044\u4e0a\u624b\u306e\u9ad8\u6728\u3055\u3093"
+        "\u304b\u3089\u304b\u3044\u4e0a\u624b\u306e\u9ad8\u6728\u3055\u3093",
+        "Teasing Master Takagi-san",
+        "\u64c5\u9577\u6349\u5f04\u4eba\u7684\u9ad8\u6728\u540c\u5b78"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -89818,6 +91418,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 100395
+      },
+      "displayName": "\u7f8e\u5999\u5c04\u51fb\u90e8",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 100400
       },
       "displayName": "SNS\u8b66\u5bdf",
@@ -90927,6 +92538,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 100999
+      },
+      "displayName": "\u5317\u6781\u767e\u8d27\u7684\u79cb\u4e43\u5c0f\u59d0",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 101001
       },
       "displayName": "\u6765\u73a9\u6e38\u620f\u5427",
@@ -91545,6 +93167,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 101255
+      },
+      "displayName": "\u70e6\u607c\u7740\u604b\u7231\u7684\u60e0\u8389",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -94677,6 +96310,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 103995
+      },
+      "displayName": "\u5973\u795e\u964d\u4e34",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 104004
       },
       "displayName": "\u661f\u4e4b\u5c9b\u55b5\u55b5",
@@ -95805,6 +97449,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 104978
+      },
+      "displayName": "\u5b87\u5b99\u6218\u8230\u63d0\u62c9\u7c73\u65af",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 104979
       },
       "displayName": "\u4e00\u8138\u5acc\u5f03\u8868\u60c5\u7684\u59b9\u5b50\u7ed9\u4f60\u770b\u80d6\u6b212",
@@ -96176,6 +97831,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 105338
+      },
+      "displayName": "\u963f\u5c14\u6d85\u4e8b\u4ef6\u7c3f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -96661,6 +98327,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 106260
+      },
+      "displayName": "\u7ee7\u6bcd",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -97672,7 +99349,8 @@
         "\u5c0f\u6797\u5bb6\u7684\u5973\u4ec6\u9f99S",
         "\u5c0f\u6797\u5bb6\u7684\u9f99\u5973\u4ec6 \u7b2c\u4e8c\u5b63",
         "\u5c0f\u6797\u3055\u3093\u3061\u306e\u30e1\u30a4\u30c9\u30e9\u30b4\u30f3S",
-        "Miss Kobayashi's Dragon Maid S"
+        "Miss Kobayashi's Dragon Maid S",
+        "\u5c0f\u6797\u5bb6\u7684\u9f8d\u5973\u50d5 S"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -100762,6 +102440,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 111711
+      },
+      "displayName": "\u9ec4\u660f\u5149\u5f71",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 111734
       },
       "displayName": "\u7535\u5f71 GIVEN",
@@ -101694,6 +103383,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 112830
+      },
+      "displayName": "\u5824\u4e9a\u7a46\u5e1d\u56fd\u7269\u8bed\uff5e\u4ece\u65ad\u5934\u53f0\u5f00\u59cb\uff0c\u516c\u4e3b\u91cd\u751f\u540e\u7684\u9006\u8f6c\u4eba\u751f\uff5e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 112930
       },
       "displayName": "\u7231\u60c5\u53ef\u4ee5\u5206\u5272\u5417\uff1f",
@@ -101863,7 +103563,8 @@
       },
       "displayName": "\u5929\u5b98\u8d50\u798f",
       "aliases": [
-        "\u5929\u5b98\u8cdc\u798f"
+        "\u5929\u5b98\u8cdc\u798f",
+        "Heaven Official's Blessing"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -101966,6 +103667,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 113399
+      },
+      "displayName": "\u5824\u4e9a\u7a46\u5e1d\u56fd\u7269\u8bed\uff5e\u4ece\u65ad\u5934\u53f0\u5f00\u59cb\uff0c\u516c\u4e3b\u91cd\u751f\u540e\u7684\u9006\u8f6c\u4eba\u751f\uff5e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -102742,6 +104454,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 114203
+      },
+      "displayName": "\u8f6c\u751f\u540e\u7684\u5927\u5723\u5973\uff0c\u6781\u529b\u9690\u7792\u5723\u5973\u7684\u8eab\u5206 A Tale of The Great Saint",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 114232
       },
       "displayName": "\u5243\u987b\u3002\u7136\u540e\u6361\u5230\u5973\u9ad8\u4e2d\u751f",
@@ -103271,6 +104994,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 114976
+      },
+      "displayName": "\u84dd\u6eaa\u9547",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 114979
       },
       "displayName": "Love Live! Superstar!!",
@@ -103571,7 +105305,7 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
-        "id": 115979
+        "id": 115980
       },
       "displayName": "\u6885\u8482\u4e9a\u8f6c\u751f\u7269\u8bed",
       "aliases": [],
@@ -104368,6 +106102,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 116799
+      },
+      "displayName": "\u6700\u540e\u53ef\u4ee5\u518d\u62dc\u6258\u60a8\u4e00\u4ef6\u4e8b\u5417\uff1f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -105521,6 +107266,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 119690
+      },
+      "displayName": "\u8fdf\u65e9\u662f\u6700\u5f3a\u7684\u70bc\u91d1\u672f\u5e08\uff1f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 119696
       },
       "displayName": "\u5973\u6b66\u795e\u7684\u9910\u684cII",
@@ -105529,6 +107285,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 119704
+      },
+      "displayName": "\u8fdf\u65e9\u662f\u6700\u5f3a\u7684\u70bc\u91d1\u672f\u5e08\uff1f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -106010,6 +107777,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 120980
+      },
+      "displayName": "\u67d0\u5929\u6210\u4e3a\u9b54\u795e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 121026
       },
       "displayName": "\u7535\u5f71 Healin' Good \u2665 \u5149\u4e4b\u7f8e\u5c11\u5973 \u68a6\u60f3\u7684\u5c0f\u9547\u5fc3\u52a8\u4e0d\u5df2\uff01GoGo\uff01\u5927\u53d8\u8eab\uff01\uff01",
@@ -106101,6 +107879,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 121541
+      },
+      "displayName": "\u9f99\u4e0e\u8393",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -106429,17 +108218,6 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
-    },
-    {
-      "key": {
-        "platform": "ANILIST",
-        "kind": "MEDIA",
-        "id": 122192
-      },
-      "displayName": "\u516c\u53f8\u7684\u5c0f\u5c0f\u524d\u8f88",
-      "aliases": [],
-      "sourceId": "wikidata-p8731",
-      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -108060,6 +109838,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 126273
+      },
+      "displayName": "\u4e2d\u5e74\u7537\u7684\u5f02\u4e16\u754c\u7f51\u8d2d\u751f\u6d3b",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 126275
       },
       "displayName": "\u5b87\u5b99\u6218\u8230\u5927\u548c\u53f7\u7684\u65f6\u4ee3 \u897f\u53862202\u5e74\u7684\u9009\u62e9",
@@ -108559,6 +110348,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 127010
+      },
+      "displayName": "\u6210\u4e3a\u94c1\u5320\u5728\u5f02\u4e16\u754c\u5ea6\u8fc7\u60a0\u95f2\u4eba\u751f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -109259,6 +111059,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 128518
+      },
+      "displayName": "\u5f02\u4e16\u754c\u7684\u5904\u7f6e\u4f9d\u793e\u755c\u800c\u5b9a",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 128545
       },
       "displayName": "\u767d\u7802\u7684\u6c34\u65cf\u9986",
@@ -109421,6 +111232,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 128799
+      },
+      "displayName": "\u4f18\u96c5\u8d35\u65cf\u7684\u4f11\u5047\u6307\u5357",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -110359,6 +112181,28 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 130624
+      },
+      "displayName": "\u541e\u566c\u661f\u7a7a",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 130668
+      },
+      "displayName": "\u70ed\u8840\u590f\u65e5",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 130687
       },
       "displayName": "\u4e0d\u65f6\u8f7b\u58f0\u5730\u4ee5\u4fc4\u8bed\u906e\u7f9e\u7684\u90bb\u5ea7\u827e\u8389\u540c\u5b66",
@@ -110520,6 +112364,17 @@
         "id": 130804
       },
       "displayName": "\u8f6c\u5b66\u540e\u73ed\u4e0a\u7684\u6e05\u7eaf\u53ef\u7231\u7f8e\u5c11\u5973\uff0c\u7adf\u662f\u5c0f\u65f6\u5019\u73a9\u5728\u4e00\u8d77\u7684\u54e5\u513f\u4eec",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 130833
+      },
+      "displayName": "\u6211\u4eec\u9677\u5165\u604b\u7231\u7684\u7406\u7531",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -110702,6 +112557,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 131253
+      },
+      "displayName": "\u6709\u517d\u7109",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -112350,6 +114216,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 135822
+      },
+      "displayName": "\u672a\u6210\u5e74",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 135827
       },
       "displayName": "\u7fa4\u82b1\u7efd\u653e\u3001\u4eff\u5982\u4fee\u7f57",
@@ -112731,6 +114608,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 136498
+      },
+      "displayName": "\u77e2\u91ce\u540c\u5b66\u7684\u666e\u901a\u65e5\u5e38",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 136508
       },
       "displayName": "\u548c\u673a\u5668\u4eba\u556a\u556a\u556a\u80fd\u7b97\u5728\u7ecf\u9a8c\u6b21\u6570\u91cc\u5417\uff1f\uff1f",
@@ -112776,6 +114664,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 136709
+      },
+      "displayName": "Double Fake Under the Gundam",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -113666,6 +115565,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 138817
+      },
+      "displayName": "\u767d\u4e95\u30ab\u30a4\u30a6\u00d7\u51fa\u6c34\u307d\u3059\u304b\u77ed\u7bc7\u96c6",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 138882
       },
       "displayName": "\u7ec4\u957f\u5973\u513f\u4e0e\u7167\u6599\u4e13\u5458",
@@ -114359,6 +116269,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 140006
+      },
+      "displayName": "\u54c8\u91cc\u65af\u7684\u65cb\u98ce",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 140036
       },
       "displayName": "\u806a\u660e\u7684\u4e00\u4f11 \u9732\u59ec\uff0c\u6625\u5929\u5230\u4e86\uff01",
@@ -114455,6 +116376,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 140407
+      },
+      "displayName": "\u53f2\u8bd7\u7ea7\u9886\u5730\u8bbe\u8ba1\u5e08",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -114729,6 +116661,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 140855
+      },
+      "displayName": "\u5409\u4f0a\u5361\u54c7",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -115182,7 +117125,8 @@
       },
       "displayName": "\u98df\u8349\u8001\u9f99\u88ab\u51a0\u4ee5\u6076\u9f99\u4e4b\u540d",
       "aliases": [
-        "\u9f625000\u5e74\u306e\u8349\u98df\u30c9\u30e9\u30b4\u30f3\u3001\u3044\u308f\u308c\u306a\u304d\u90aa\u7adc\u8a8d\u5b9a"
+        "\u9f625000\u5e74\u306e\u8349\u98df\u30c9\u30e9\u30b4\u30f3\u3001\u3044\u308f\u308c\u306a\u304d\u90aa\u7adc\u8a8d\u5b9a",
+        "A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -115576,6 +117520,17 @@
         "id": 142687
       },
       "displayName": "\u5224\u5904\u52c7\u8005\u5211 \u60e9\u7f5a\u52c7\u80059004\u961f\u5211\u52a1\u7eaa\u5f55",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 142688
+      },
+      "displayName": "\u6c34\u5c5e\u6027\u7684\u9b54\u6cd5\u5e08",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -116272,6 +118227,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 144073
+      },
+      "displayName": "\u6076\u98df\u5343\u91d1\u4e0e\u72c2\u8840\u516c\u7235",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 144077
       },
       "displayName": "\u6076\u98df\u5343\u91d1\u4e0e\u72c2\u8840\u516c\u7235",
@@ -116600,6 +118566,7 @@
       },
       "displayName": "\u5492\u672f\u56de\u6218 \u7b2c\u4e8c\u5b63",
       "aliases": [
+        "\u5492\u672f\u56de\u6218 \u6000\u7389\uff65\u7389\u6298 / \u6da9\u8c37\u4e8b\u53d8",
         "\u546a\u8853\u5efb\u6226 \u61d0\u7389\u30fb\u7389\u6298\uff0f\u6e0b\u8c37\u4e8b\u5909(\u7b2c2\u671f)",
         "JUJUTSU KAISEN Season2",
         "\u5492\u8853\u8ff4\u6230 \u7b2c\u4e8c\u5b63"
@@ -116898,6 +118865,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 146020
+      },
+      "displayName": "\u8001\u5a4618\u5c81",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -117866,6 +119844,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 148439
+      },
+      "displayName": "\u96f7\u97063\u4eba\u7ec4",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -120025,6 +122014,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 154981
+      },
+      "displayName": "\u6ce5\u6cde\u7684\u9910\u684c",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 154999
       },
       "displayName": "\u9634\u9633\u5e08",
@@ -120310,10 +122310,10 @@
       "displayName": "\u5927\u5c0f\u59d0\u548c\u770b\u95e8\u72ac",
       "aliases": [
         "\u5927\u5c0f\u59d0\u4e0e\u770b\u95e8\u72d7",
-        "\u5927\u5c0f\u59d0\u548c\u770b\u9580\u72ac",
         "\u304a\u5b22\u3068\u756a\u72ac\u304f\u3093",
         "A Girl and Her Guard Dog",
-        "A Girl & Her Guard Dog"
+        "A Girl & Her Guard Dog",
+        "\u5927\u5c0f\u59d0\u548c\u770b\u9580\u72ac"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -120936,6 +122936,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 156914
+      },
+      "displayName": "\u8c01\u770b\u89c1\u4e86\u5b54\u96c0\u5728\u8df3\u821e\uff1f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 156935
       },
       "displayName": "\u9634\u89d2\u8fa3\u59b9\u4e5f\u60f3\u8981\u51fa\u98ce\u5934",
@@ -121028,6 +123039,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 157491
+      },
+      "displayName": "\u6253\u6742\u8d4b\u4e88\u672f\u5e08\u5bdf\u89c9\u5230\u81ea\u5df1\u6700\u5f3a",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -123914,6 +125936,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 165162
+      },
+      "displayName": "\u8eab\u4e3a\u5973\u4ec6\u8fd9\u662f\u5f53\u7136\u7684\u3002\uff5e\u906d\u53d7\u8bec\u9677\u7684\u4e07\u80fd\u5973\u4ec6\u51b3\u5b9a\u8e0f\u4e0a\u65c5\u9014\uff5e",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 165171
       },
       "displayName": "\u91d1\u724c\u5f97\u4e3b",
@@ -124302,7 +126335,9 @@
         "id": 166475
       },
       "displayName": "\u7f57\u5c0f\u9ed1\u6218\u8bb02",
-      "aliases": [],
+      "aliases": [
+        "\u7f85\u5c0f\u9ed2\u6226\u8a182 \u307c\u304f\u3089\u304c\u671b\u3080\u672a\u6765"
+      ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
     },
@@ -125314,6 +127349,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 169148
+      },
+      "displayName": "\u7687\u5e1d\u4e4b\u5251",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -126748,7 +128794,6 @@
       },
       "displayName": "\u5996\u602a\u5b66\u6821\u7684\u65b0\u4eba\u6559\u5e08\uff01",
       "aliases": [
-        "\u5996\u602a\u5b78\u6821\u7684\u83dc\u9ce5\u8001\u5e2b\uff01",
         "\u5996\u602a\u5b66\u6821\u306e\u5148\u751f\u306f\u3058\u3081\u307e\u3057\u305f\uff01",
         "A Terrified Teacher at Ghoul School!",
         "\u5996\u602a\u5b78\u6821\u7684\u83dc\u9ce5\u8001\u5e2b!"
@@ -126889,6 +128934,17 @@
         "platform": "ANILIST",
         "kind": "MEDIA",
         "id": 172089
+      },
+      "displayName": "\u9b3c\u7684\u65b0\u5a18",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 172091
       },
       "displayName": "\u9b3c\u7684\u65b0\u5a18",
       "aliases": [],
@@ -127104,8 +129160,10 @@
       },
       "displayName": "\u5492\u672f\u56de\u6218 \u6b7b\u706d\u56de\u6e38 \u524d\u7bc7",
       "aliases": [
+        "\u5492\u672f\u56de\u6218 \u7b2c\u4e09\u5b63",
         "\u546a\u8853\u5efb\u6226 \u6b7b\u6ec5\u56de\u6e38 \u524d\u7de8",
         "JUJUTSU KAISEN The Culling Game Part 1",
+        "Jujutsu Kaisen Season 3",
         "\u5492\u8853\u8ff4\u6230 \u6b7b\u6ec5\u8ff4\u6e38 \u524d\u7bc7"
       ],
       "sourceId": "bangumi-data",
@@ -127295,11 +129353,23 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 173304
+      },
+      "displayName": "\u732b\u9762\u5177\u5c11\u5e74",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 173313
       },
       "displayName": "\u6211\u4eec\u8fd9\u4e00\u5bb6NEXT",
       "aliases": [
-        "\u3042\u305f\u3057\u30f3\u3061NEXT"
+        "\u3042\u305f\u3057\u30f3\u3061NEXT",
+        "\u6211\u5011\u9019\u4e00\u5bb6NEXT"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -130527,6 +132597,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 180541
+      },
+      "displayName": "\u51b0\u6cb3\u672b\u4e16\uff0c\u6211\u56e4\u79ef\u4e86\u767e\u4ebf\u7269\u8d44",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 180599
       },
       "displayName": "\u9999\u8549\u55b5\u6e38\u4e16\u754c",
@@ -130684,6 +132765,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 180890
+      },
+      "displayName": "\u5929\u4e0b\u7b2c\u4e00\u7684\u9752\u6885\u7af9\u9a6c",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -130870,6 +132962,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 181656
+      },
+      "displayName": "\u8c01\u6740\u4e86\u52c7\u8005",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -131232,7 +133335,8 @@
       },
       "displayName": "\u3010\u6211\u63a8\u7684\u5b69\u5b50\u3011 \u7b2c\u4e09\u5b63",
       "aliases": [
-        "\u3010\u63a8\u3057\u306e\u5b50\u3011(\u7b2c3\u671f)"
+        "\u3010\u63a8\u3057\u306e\u5b50\u3011(\u7b2c3\u671f)",
+        "\u3010OSHI NO KO\u3011(Season 3)"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -132715,7 +134819,8 @@
       },
       "displayName": "\u545c\u8393\u732b\u732b",
       "aliases": [
-        "\u30f3\u3081\u306d\u3053"
+        "\u30f3\u3081\u306d\u3053",
+        "\u55da\u8393\u8c93\u8c93"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -133542,6 +135647,17 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 188155
+      },
+      "displayName": "\u72ec\u5251\u590d\u6b8b\u95e8",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 188216
       },
       "displayName": "\u5929\u4e2d\u9f99\u95e8",
@@ -133849,6 +135965,19 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 190054
+      },
+      "displayName": "\u6211\u7684\u5e78\u798f\u5a5a\u59fb \u7279\u522b\u7bc7",
+      "aliases": [
+        "\u308f\u305f\u3057\u306e\u5e78\u305b\u306a\u7d50\u5a5a \u7279\u5225\u7bc7"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 190143
       },
       "displayName": "\u6625\u590f\u79cb\u51ac\u4ee3\u884c\u8005 \u6625\u4e4b\u821e",
@@ -134134,7 +136263,8 @@
       },
       "displayName": "\u5492\u672f\u56de\u6218 \u6000\u7389\u00b7\u7389\u6298 \u603b\u96c6\u7bc7",
       "aliases": [
-        "\u546a\u8853\u5efb\u6226 \u61d0\u7389\u30fb\u7389\u6298 \u7dcf\u96c6\u7de8"
+        "\u546a\u8853\u5efb\u6226 \u61d0\u7389\u30fb\u7389\u6298 \u7dcf\u96c6\u7de8",
+        "\u5287\u5834\u7248 \u5492\u8853\u8ff4\u6230 \u61f7\u7389\u30fb\u7389\u6298"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
@@ -134176,6 +136306,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 193466
+      },
+      "displayName": "\u9ad8\u97f3\u8ba9\u5c0f\u5c9a\u8138\u7ea2\u5fc3\u8df3",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -134705,6 +136846,7 @@
       "displayName": "\u6469\u7eea",
       "aliases": [
         "MAO",
+        "Mao",
         "MAO \u6469\u7dd2",
         "MAO\u6469\u7dd2"
       ],
@@ -134839,6 +136981,7 @@
       "displayName": "\u602a\u7269\u5f39\u73e0 DEADVERSE RELOADED",
       "aliases": [
         "\u30e2\u30f3\u30b9\u30bf\u30fc\u30b9\u30c8\u30e9\u30a4\u30af \u30c7\u30c3\u30c9\u30d0\u30fc\u30b9\u30ea\u30ed\u30fc\u30c7\u30c3\u30c9",
+        "Strike World: Deadverse Reloaded the Anime",
         "\u602a\u7269\u5f48\u73e0 \u7d42\u7109\u4e16\u754c \u91cd\u88dd\u4e0a\u9663"
       ],
       "sourceId": "bangumi-data",
@@ -135163,6 +137306,17 @@
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 198459
+      },
+      "displayName": "\u98de\u9f99\u5341\u4e09\u961f",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -135859,6 +138013,30 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 203065
+      },
+      "displayName": "\u30de\u30cd\u30fc\u30a6\u30a9\u30fc\u30ba \u301c\u72d9\u308f\u308c\u305f\u30a6\u30a9\u30fc\u30bf\u30fc\u30d5\u30ed\u30f3\u30c8\u8a08\u753b\u301c",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 203275
+      },
+      "displayName": "\u6076\u9b54\u7eb9\u7ae0",
+      "aliases": [
+        "\u30c7\u30e2\u30f3\u30ba\u30fb\u30af\u30ec\u30b9\u30c8"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 203296
       },
       "displayName": "\u5361\u7247\u6218\u6597\u5148\u5bfc\u8005 Divinez \u5e7b\u771f\u661f\u6218\u7bc7",
@@ -136111,17 +138289,43 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 205896
+      },
+      "displayName": "\u548c\u6ca1\u6709\u4fe1\u5f92\u7684\u5973\u795e\u5927\u4eba\u4e00\u8d77\u653b\u7565\u5f02\u4e16\u754c",
+      "aliases": [
+        "\u4fe1\u8005\u30bc\u30ed\u306e\u5973\u795e\u30b5\u30de\u3068\u59cb\u3081\u308b\u7570\u4e16\u754c\u653b\u7565",
+        "Full Clearing Another World under a Goddess with Zero Believers",
+        "\u548c\u6c92\u6709\u4fe1\u5f92\u7684\u5973\u795e\u5927\u4eba\u4e00\u8d77\u653b\u7565\u7570\u4e16\u754c"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 205909
       },
       "displayName": "\u8424\u706b\u866b\u7684\u51fa\u5ac1",
       "aliases": [
         "\u8424\u706b\u866b\u4e4b\u5a5a",
-        "Firefly Wedding",
         "\u30db\u30bf\u30eb\u306e\u5ac1\u5165\u308a",
+        "Firefly Wedding",
         "\u87a2\u706b\u87f2\u7684\u51fa\u5ac1"
       ],
       "sourceId": "bangumi-data",
       "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 206042
+      },
+      "displayName": "\u53f2\u65e0\u524d\u4f8b\u7684\u5251\u672f\u5929\u624d",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
     },
     {
       "key": {
@@ -136735,6 +138939,19 @@
       "key": {
         "platform": "ANILIST",
         "kind": "MEDIA",
+        "id": 213457
+      },
+      "displayName": "\u611a\u8005\u4e4b\u591c",
+      "aliases": [
+        "\u30d5\u30fc\u30eb\u30ca\u30a4\u30c8"
+      ],
+      "sourceId": "bangumi-data",
+      "mediaKind": "ANIME"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
         "id": 213506
       },
       "displayName": "\u5317\u6597\u795e\u62f3 \u62f3\u738b\u519b\u6742\u5175\u4eec\u7684\u633d\u6b4c \u7b2c\u4e8c\u5b63",
@@ -136827,6 +139044,17 @@
         "id": 219135
       },
       "displayName": "\u53d8\u6362\u7684\u5979\u4eec",
+      "aliases": [],
+      "sourceId": "wikidata-p8731",
+      "mediaKind": "MANGA"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "MEDIA",
+        "id": 219291
+      },
+      "displayName": "BARTLET FAIRY BASSLET",
       "aliases": [],
       "sourceId": "wikidata-p8731",
       "mediaKind": "MANGA"
@@ -137118,6 +139346,16 @@
         "id": 95039
       },
       "displayName": "\u8d3e\u68ee\u00b7\u9053\u683c\u62c9\u65af",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 95040
+      },
+      "displayName": "\u80fd\u767b\u9ebb\u7f8e\u5b50",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -141549,10 +143787,8 @@
         "kind": "STAFF",
         "id": 95890
       },
-      "displayName": "\u6236\u677e\u9059",
-      "aliases": [
-        "\u6237\u677e\u9065"
-      ],
+      "displayName": "\u6237\u677e\u9065",
+      "aliases": [],
       "sourceId": "wikidata-p11227"
     },
     {
@@ -144452,6 +146688,16 @@
         "id": 97202
       },
       "displayName": "\u6881\u5e86\u4e00",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 97204
+      },
+      "displayName": "\u5ddd\u53e3\u5f00\u6cbb",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -149849,6 +152095,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 101490
+      },
+      "displayName": "\u4f1a\u5ddd\u6607",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 101494
       },
       "displayName": "\u77e5\u5ff5\u4f91\u674e",
@@ -153305,6 +155561,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 104801
+      },
+      "displayName": "\u963f\u5170",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 104803
       },
       "displayName": "\u8d35\u5bb6\u5802\u5b50",
@@ -154336,6 +156602,16 @@
         "id": 106262
       },
       "displayName": "\u5e73\u5c71\u5706",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 106297
+      },
+      "displayName": "\u6c34\u6fd1\u7948",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -158085,6 +160361,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 118922
+      },
+      "displayName": "\u7530\u6cfd\u8309\u7eaf",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 118985
       },
       "displayName": "\u4e0b\u59bb\u7531\u5e78",
@@ -158575,6 +160861,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 121107
+      },
+      "displayName": "\u674e\u7384\u6c11",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 121257
       },
       "displayName": "\u767d\u6ee8\u9e25",
@@ -158588,6 +160884,16 @@
         "id": 121585
       },
       "displayName": "\u5188\u90e8\u542f\u4e00",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 121821
+      },
+      "displayName": "\u77f3\u89c1\u821e\u83dc\u9999",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -158745,6 +161051,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 122966
+      },
+      "displayName": "\u5e02\u5ddd\u82cd",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 123012
       },
       "displayName": "\u9ad8\u6865\u8c05",
@@ -158888,6 +161204,16 @@
         "id": 125482
       },
       "displayName": "\u7c73\u5c71\u6709\u4f73\u5b50",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 125523
+      },
+      "displayName": "\u58a8\u9999\u94dc\u81ed",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -159929,6 +162255,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 140542
+      },
+      "displayName": "\u7ef4\u6258\u91cc\u5965\u00b7\u827e\u6cd5\u5229",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 140630
       },
       "displayName": "\u94c3\u6728\u4fca\u4e8c",
@@ -160793,6 +163129,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 156842
+      },
+      "displayName": "\u4e00\u6c6a\u7a7a\u6c14",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 156928
       },
       "displayName": "\u65e5\u9ad8\u5149\u5553",
@@ -160873,6 +163219,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 158851
+      },
+      "displayName": "\u5b59\u5471",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 159153
       },
       "displayName": "\u5c9b\u5d0e\u85e4\u6751",
@@ -160906,6 +163262,16 @@
         "id": 159568
       },
       "displayName": "\u65f6\u4e43\u7a7a",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 159605
+      },
+      "displayName": "\u5927\u884c\u9053\u52a8\u6f2b",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -161166,6 +163532,16 @@
         "id": 164131
       },
       "displayName": "\u771f\u767d\u5065\u592a\u6717",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 164145
+      },
+      "displayName": "\u548c\u6cc9\u98ce\u82b1",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -162498,6 +164874,16 @@
         "id": 202500
       },
       "displayName": "\u827e\u7433\u00b7\u5361\u5e0c\u5c14",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 202771
+      },
+      "displayName": "\u5218\u579a",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -165051,6 +167437,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 263254
+      },
+      "displayName": "\u7a0b\u6653\u6995",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 263340
       },
       "displayName": "\u5965\u683c\u00b7\u66fc\u72c4\u8bfa",
@@ -167349,6 +169745,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 343535
+      },
+      "displayName": "\u8bb0\u5fc6\u7684\u6d77",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 343536
       },
       "displayName": "\u4e95\u6d66\u65b0",
@@ -167881,6 +170287,16 @@
       "key": {
         "platform": "ANILIST",
         "kind": "STAFF",
+        "id": 383112
+      },
+      "displayName": "\u5f20\u6587\u94b0",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
         "id": 383893
       },
       "displayName": "\u6bd4\u5609\u9f99\u4e8c",
@@ -167964,6 +170380,16 @@
         "id": 392183
       },
       "displayName": "\u6851\u7530\u4f73\u7950",
+      "aliases": [],
+      "sourceId": "wikidata-p11227"
+    },
+    {
+      "key": {
+        "platform": "ANILIST",
+        "kind": "STAFF",
+        "id": 403721
+      },
+      "displayName": "\u65e9\u5ddd\u521a\u53f2",
       "aliases": [],
       "sourceId": "wikidata-p11227"
     },
@@ -179767,6 +182193,12 @@
     },
     {
       "mediaKind": "ANIME",
+      "aniListId": 2593,
+      "bangumiSubjectId": 233,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
       "aniListId": 2594,
       "bangumiSubjectId": 3846,
       "sourceId": "bangumi-data"
@@ -182329,6 +184761,18 @@
     },
     {
       "mediaKind": "ANIME",
+      "aniListId": 3782,
+      "bangumiSubjectId": 812,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 3783,
+      "bangumiSubjectId": 767,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
       "aniListId": 3784,
       "bangumiSubjectId": 3302,
       "sourceId": "bangumi-data"
@@ -183069,6 +185513,18 @@
       "mediaKind": "ANIME",
       "aniListId": 4264,
       "bangumiSubjectId": 15184,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 4280,
+      "bangumiSubjectId": 766,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 4282,
+      "bangumiSubjectId": 1333,
       "sourceId": "bangumi-data"
     },
     {
@@ -184173,6 +186629,18 @@
       "mediaKind": "ANIME",
       "aniListId": 5203,
       "bangumiSubjectId": 134961,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 5204,
+      "bangumiSubjectId": 2225,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 5205,
+      "bangumiSubjectId": 3423,
       "sourceId": "bangumi-data"
     },
     {
@@ -185889,6 +188357,12 @@
       "mediaKind": "ANIME",
       "aniListId": 6951,
       "bangumiSubjectId": 23303,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 6954,
+      "bangumiSubjectId": 11629,
       "sourceId": "bangumi-data"
     },
     {
@@ -217849,6 +220323,12 @@
     },
     {
       "mediaKind": "ANIME",
+      "aniListId": 190054,
+      "bangumiSubjectId": 551304,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
       "aniListId": 190143,
       "bangumiSubjectId": 551455,
       "sourceId": "bangumi-data"
@@ -218695,6 +221175,12 @@
     },
     {
       "mediaKind": "ANIME",
+      "aniListId": 203275,
+      "bangumiSubjectId": 612608,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
       "aniListId": 203296,
       "bangumiSubjectId": 591584,
       "sourceId": "bangumi-data"
@@ -218805,6 +221291,12 @@
       "mediaKind": "ANIME",
       "aniListId": 205772,
       "bangumiSubjectId": 621449,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 205896,
+      "bangumiSubjectId": 621073,
       "sourceId": "bangumi-data"
     },
     {
@@ -219085,6 +221577,12 @@
     },
     {
       "mediaKind": "ANIME",
+      "aniListId": 213457,
+      "bangumiSubjectId": 661692,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
       "aniListId": 213458,
       "bangumiSubjectId": 526102,
       "sourceId": "bangumi-data"
@@ -219123,6 +221621,12 @@
       "mediaKind": "ANIME",
       "aniListId": 216557,
       "bangumiSubjectId": 617273,
+      "sourceId": "bangumi-data"
+    },
+    {
+      "mediaKind": "ANIME",
+      "aniListId": 216895,
+      "bangumiSubjectId": 701782,
       "sourceId": "bangumi-data"
     }
   ],
@@ -228597,7 +231101,8 @@
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u4fef\u77b0\u98a8\u666f"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 2594,
@@ -231594,14 +234099,16 @@
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u6bba\u4eba\u8003\u5bdf(\u524d)"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 3783,
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u75db\u89ba\u6b98\u7559"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 3784,
@@ -232558,14 +235065,16 @@
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u4f3d\u85cd\u4e4b\u6d1e"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 4282,
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u77db\u76fe\u87ba\u65cb"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 4304,
@@ -234164,14 +236673,16 @@
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u5fd8\u537b\u9304\u97f3"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 5205,
       "names": [
         "\u7a7a\u4e4b\u5883\u754c \u6bba\u4eba\u8003\u5bdf(\u5f8c)"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 5208,
@@ -236662,7 +239173,8 @@
       "names": [
         "\u7a7a\u4e4b\u5883\u754c"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 6956,
@@ -285206,7 +287718,8 @@
       "names": [
         "\u6211\u7684\u5e78\u798f\u5a5a\u7d04 \u7279\u5225\u7bc7"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 190143,
@@ -285436,7 +287949,8 @@
     {
       "aniListId": 193294,
       "names": [
-        "\u57f7\u8ff7\u7537"
+        "\u57f7\u8ff7\u7537",
+        "\u504f\u8981\u559c\u6b61\u4f60"
       ],
       "sourceId": "soruly-anilist-chinese"
     },
@@ -286874,7 +289388,8 @@
       "names": [
         "\u60e1\u9b54\u7d0b\u7ae0"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 203296,
@@ -287139,7 +289654,8 @@
       "names": [
         "\u548c\u6c92\u6709\u4fe1\u5f92\u7684\u5973\u795e\u5927\u4eba\u4e00\u8d77\u653b\u7565\u7570\u4e16\u754c"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 205909,
@@ -288149,7 +290665,8 @@
       "names": [
         "\u611a\u8005\u4e4b\u591c"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 213465,
@@ -288421,6 +290938,13 @@
       "sourceId": "soruly-anilist-chinese"
     },
     {
+      "aniListId": 214443,
+      "names": [
+        "\u30d2\u30c8\u30ea\u59bb"
+      ],
+      "sourceId": "soruly-anilist-chinese"
+    },
+    {
       "aniListId": 214461,
       "names": [
         "\u6211\u9019\u500b\u771f\u6b63\u7684\u8056\u5973\u906d\u5230\u653e\u9010\u3002\u6240\u4ee5\u9019\u500b\u570b\u5bb6\u8981\u5b8c\u86cb\u4e86"
@@ -288562,7 +291086,8 @@
       "names": [
         "\u85cd\u8272\u50b3\u627f Welsh & Shedar"
       ],
-      "sourceId": "soruly-anilist-chinese"
+      "sourceId": "soruly-anilist-chinese",
+      "mediaKind": "ANIME"
     },
     {
       "aniListId": 216939,
