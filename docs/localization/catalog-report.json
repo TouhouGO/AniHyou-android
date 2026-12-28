@@ -1,31 +1,31 @@
 {
-  "version": "2026.11.07",
+  "version": "2026.12.28",
   "component_versions": [
-    "bangumi-data-94ea82be75d9",
-    "soruly-913bb1dcd8f6",
-    "wikidata-p11227-ec7de43b3e22",
-    "wikidata-p11736-7a79c3e35ede",
-    "wikidata-p8731-a255f54cd797"
+    "bangumi-data-719e1f51a25c",
+    "soruly-c9a207a458c6",
+    "wikidata-p11227-ad96fe021980",
+    "wikidata-p11736-88637975cc66",
+    "wikidata-p8731-7bc2c60567f0"
   ],
   "source_count": 6,
-  "record_count": 13277,
+  "record_count": 13673,
   "records_by_kind": {
-    "CHARACTER": 799,
-    "ANIME": 7785,
-    "MANGA": 1590,
-    "STAFF": 3103
+    "CHARACTER": 870,
+    "ANIME": 7874,
+    "MANGA": 1801,
+    "STAFF": 3128
   },
   "tag_count": 426,
-  "link_count": 8169,
-  "search_alias_count": 8683,
-  "catalog_sha256": "be12dfeaad442016528d5a83ed648266c04c7cccbcb763dc260070a85e398a9a",
+  "link_count": 8266,
+  "search_alias_count": 8712,
+  "catalog_sha256": "5823cc8e57dfeadd8c9304154faff5017480e61ee3a2162205120c1f6c1dd280",
   "source_reports": {
     "bangumi-data": {
-      "source_revision": "94ea82be75d9e617c7970bb0fd0670ae5c60e53d",
-      "source_sha256": "c21466156d528eea24f2b32c7b36c9ec11273801037efdc698eccf3a475a893f",
-      "input_items": 8925,
-      "without_anilist_id": 597,
-      "without_simplified_title": 406,
+      "source_revision": "719e1f51a25cfea3f440e170eeac5389ada4c5b3",
+      "source_sha256": "4d55dab3ee480e4c07e41b5c62db8e639971e87fd289273799aec5d4d0296bc0",
+      "input_items": 9024,
+      "without_anilist_id": 594,
+      "without_simplified_title": 414,
       "conflicting_ids": [
         21,
         93,
@@ -38,6 +38,7 @@
         3371,
         6067,
         8481,
+        9387,
         13601,
         14751,
         14807,
@@ -81,10 +82,10 @@
         189046
       ],
       "ambiguous_item_ids": [],
-      "accepted_records": 7785,
+      "accepted_records": 7874,
       "links": {
-        "accepted_links": 8169,
-        "input_items": 8925,
+        "accepted_links": 8266,
+        "input_items": 9024,
         "shared_anilist_ids": [
           21,
           93,
@@ -97,6 +98,7 @@
           3371,
           6067,
           8481,
+          9387,
           13601,
           14751,
           14807,
@@ -158,12 +160,12 @@
     },
     "P11227": {
       "property": "P11227",
-      "fetched_at": "2026-11-05T01:58:00.471973+00:00",
-      "source_sha256": "ec7de43b3e22773fad90b6653edda1624962ca6bc89a17ca960401ba48627d61",
+      "fetched_at": "2026-12-28T11:29:45.736173+00:00",
+      "source_sha256": "ad96fe0219804ddc16215807378b33f12f3ca79e74106e0bdecfca437402e227",
       "query_limit": 50000,
-      "input_rows": 4227,
-      "identity_rows": 15276,
-      "accepted_records": 3103,
+      "input_rows": 4254,
+      "identity_rows": 15476,
+      "accepted_records": 3128,
       "conflicting_ids": [],
       "identity_conflicting_ids": [],
       "ambiguous_ids": [
@@ -391,6 +393,12 @@
           "qid": "Q6162394",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "95040": {
+          "qid": "Q49569",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -5011,6 +5019,12 @@
             "zh-hans"
           ]
         },
+        "97204": {
+          "qid": "Q1721423",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "97207": {
           "qid": "Q1332841",
           "languages": [
@@ -8430,6 +8444,12 @@
             "zh-hans"
           ]
         },
+        "101490": {
+          "qid": "Q7506080",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "101494": {
           "qid": "Q1205717",
           "languages": [
@@ -10609,6 +10629,12 @@
             "zh-hans"
           ]
         },
+        "104801": {
+          "qid": "Q303464",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "104803": {
           "qid": "Q11634750",
           "languages": [
@@ -11266,6 +11292,12 @@
             "zh-hans"
           ]
         },
+        "106297": {
+          "qid": "Q11548933",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "106307": {
           "qid": "Q312690",
           "languages": [
@@ -11380,6 +11412,12 @@
           "qid": "Q3546789",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "106517": {
+          "qid": "Q1156521",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -13634,6 +13672,12 @@
             "zh-hans"
           ]
         },
+        "118922": {
+          "qid": "Q18048349",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "118985": {
           "qid": "Q11360768",
           "languages": [
@@ -13944,6 +13988,13 @@
             "zh-cn"
           ]
         },
+        "121107": {
+          "qid": "Q138167910",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "121257": {
           "qid": "Q22124923",
           "languages": [
@@ -13954,6 +14005,12 @@
           "qid": "Q11473822",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "121821": {
+          "qid": "Q29479266",
+          "languages": [
+            "zh-hans"
           ]
         },
         "121823": {
@@ -14037,6 +14094,12 @@
             "zh-hans"
           ]
         },
+        "122902": {
+          "qid": "Q24866452",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "122907": {
           "qid": "Q314993",
           "languages": [
@@ -14048,6 +14111,12 @@
           "qid": "Q18990383",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "122966": {
+          "qid": "Q48760762",
+          "languages": [
+            "zh-hans"
           ]
         },
         "123012": {
@@ -14141,6 +14210,12 @@
           "qid": "Q67498442",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "125523": {
+          "qid": "Q84921208",
+          "languages": [
+            "zh-hans"
           ]
         },
         "125711": {
@@ -14741,6 +14816,12 @@
             "zh-hans"
           ]
         },
+        "137843": {
+          "qid": "Q60989810",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "137938": {
           "qid": "Q360719",
           "languages": [
@@ -14802,6 +14883,12 @@
           "qid": "Q138041388",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "140542": {
+          "qid": "Q296244",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -15357,6 +15444,13 @@
             "zh-hans"
           ]
         },
+        "156842": {
+          "qid": "Q142200569",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "156928": {
           "qid": "Q1092200",
           "languages": [
@@ -15407,6 +15501,12 @@
             "zh-hans"
           ]
         },
+        "158851": {
+          "qid": "Q142304683",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "159153": {
           "qid": "Q1093783",
           "languages": [
@@ -15429,6 +15529,12 @@
           "qid": "Q60649413",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "159605": {
+          "qid": "Q137685898",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -15597,6 +15703,12 @@
           "qid": "Q106390267",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "164145": {
+          "qid": "Q71679217",
+          "languages": [
+            "zh-hans"
           ]
         },
         "165083": {
@@ -16446,6 +16558,12 @@
           "qid": "Q2633899",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "202771": {
+          "qid": "Q104849076",
+          "languages": [
+            "zh-hans"
           ]
         },
         "202772": {
@@ -17379,6 +17497,12 @@
             "zh-cn"
           ]
         },
+        "235244": {
+          "qid": "Q141854478",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "235416": {
           "qid": "Q55727102",
           "languages": [
@@ -18046,6 +18170,12 @@
           "qid": "Q267359",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "263254": {
+          "qid": "Q142279054",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -19519,6 +19649,12 @@
             "zh-hans"
           ]
         },
+        "343535": {
+          "qid": "Q141202062",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "343536": {
           "qid": "Q869768",
           "languages": [
@@ -19559,6 +19695,12 @@
         },
         "347423": {
           "qid": "Q5354384",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "347891": {
+          "qid": "Q136090600",
           "languages": [
             "zh-hans"
           ]
@@ -19863,6 +20005,12 @@
             "zh-hans"
           ]
         },
+        "383112": {
+          "qid": "Q142122465",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "383893": {
           "qid": "Q24260049",
           "languages": [
@@ -19918,6 +20066,12 @@
             "zh-hans"
           ]
         },
+        "403721": {
+          "qid": "Q123406197",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "408572": {
           "qid": "Q12601412",
           "languages": [
@@ -19925,18 +20079,18 @@
           ]
         }
       },
-      "identity_sha256": "6a240dc0c480ea94c4f0a701a28f23fe5c3481679f393eb6af189e4de47ac9e8",
+      "identity_sha256": "36c0a297d47e6c9c668d279a792fe0c7a004b7ddc2b1f7d0b3b18527aac21fbb",
       "query_sha256": "165e6ab57a4399ec0664f1c30bc4d48108912387c1a8fb9cf0a0736a6f53a81a",
       "identity_query_sha256": "95021c2807c6d5f18f47d02ccea01283e73a130ac1f91dacdf8f8f8f9e57c739"
     },
     "P11736": {
       "property": "P11736",
-      "fetched_at": "2026-11-05T01:59:31.780107+00:00",
-      "source_sha256": "7a79c3e35ede479b780c235a4e8f6f6a7f5d6a3ea991225e04d175ee52e63e73",
+      "fetched_at": "2026-12-28T11:29:45.736173+00:00",
+      "source_sha256": "88637975cc6634a51a8ccc672dc558b94f58ea4bc2120e0098840b32ffdf7aff",
       "query_limit": 50000,
-      "input_rows": 931,
-      "identity_rows": 6165,
-      "accepted_records": 799,
+      "input_rows": 1018,
+      "identity_rows": 6777,
+      "accepted_records": 870,
       "conflicting_ids": [],
       "identity_conflicting_ids": [
         89224
@@ -21040,6 +21194,12 @@
             "zh-hans"
           ]
         },
+        "2063": {
+          "qid": "Q38830317",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "2064": {
           "qid": "Q2640110",
           "languages": [
@@ -21092,6 +21252,12 @@
         },
         "2169": {
           "qid": "Q3198610",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "2171": {
+          "qid": "Q114263361",
           "languages": [
             "zh-hans"
           ]
@@ -21394,6 +21560,12 @@
             "zh-hans"
           ]
         },
+        "3217": {
+          "qid": "Q1153413",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "3262": {
           "qid": "Q3067453",
           "languages": [
@@ -21402,6 +21574,18 @@
         },
         "3331": {
           "qid": "Q4991940",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "3359": {
+          "qid": "Q5958654",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "3360": {
+          "qid": "Q6124007",
           "languages": [
             "zh-hans"
           ]
@@ -21433,13 +21617,15 @@
         "3585": {
           "qid": "Q3879134",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "3586": {
           "qid": "Q3935893",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "3694": {
@@ -21465,6 +21651,12 @@
           "qid": "Q9351",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "3909": {
+          "qid": "Q3276155",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -21598,10 +21790,18 @@
             "zh-hans"
           ]
         },
+        "4830": {
+          "qid": "Q4006332",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "4832": {
           "qid": "Q3816281",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "4839": {
@@ -21614,7 +21814,8 @@
         "4840": {
           "qid": "Q3812970",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "4883": {
@@ -21625,6 +21826,24 @@
         },
         "4950": {
           "qid": "Q1208039",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "4951": {
+          "qid": "Q8963446",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "4952": {
+          "qid": "Q24894102",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "4953": {
+          "qid": "Q11332159",
           "languages": [
             "zh-hans"
           ]
@@ -21872,6 +22091,12 @@
             "zh-hans"
           ]
         },
+        "6680": {
+          "qid": "Q387775",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "6688": {
           "qid": "Q1000043",
           "languages": [
@@ -21958,6 +22183,12 @@
           "qid": "Q716734",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "7598": {
+          "qid": "Q2569520",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -22055,6 +22286,12 @@
             "zh-hans"
           ]
         },
+        "8762": {
+          "qid": "Q2715063",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "8873": {
           "qid": "Q1317441",
           "languages": [
@@ -22107,6 +22344,12 @@
             "zh-hans"
           ]
         },
+        "9284": {
+          "qid": "Q3220824",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "9315": {
           "qid": "Q2450317",
           "languages": [
@@ -22146,13 +22389,15 @@
         "9508": {
           "qid": "Q3945173",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "9510": {
           "qid": "Q3843467",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "9520": {
@@ -22233,6 +22478,24 @@
             "zh-hans"
           ]
         },
+        "10229": {
+          "qid": "Q3273018",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "10230": {
+          "qid": "Q11320785",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "10234": {
+          "qid": "Q3714417",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "10284": {
           "qid": "Q11352501",
           "languages": [
@@ -22268,6 +22531,12 @@
           "qid": "Q8018095",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "10825": {
+          "qid": "Q3221733",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -22449,7 +22718,8 @@
         "18683": {
           "qid": "Q3837773",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "18880": {
@@ -22472,6 +22742,12 @@
         },
         "19566": {
           "qid": "Q3858633",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "20630": {
+          "qid": "Q3641671",
           "languages": [
             "zh-hans"
           ]
@@ -22523,6 +22799,12 @@
           "qid": "Q16549259",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "26540": {
+          "qid": "Q125226938",
+          "languages": [
+            "zh-hans"
           ]
         },
         "30398": {
@@ -22688,7 +22970,8 @@
         "38564": {
           "qid": "Q16178565",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "39705": {
@@ -22710,10 +22993,17 @@
             "zh-hans"
           ]
         },
+        "42038": {
+          "qid": "Q53459576",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "43411": {
           "qid": "Q16184962",
           "languages": [
-            "zh-cn"
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "43675": {
@@ -22745,6 +23035,12 @@
           "qid": "Q570150",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "51347": {
+          "qid": "Q133606000",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -22881,6 +23177,12 @@
             "zh-hans"
           ]
         },
+        "88032": {
+          "qid": "Q72988360",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "88350": {
           "qid": "Q104246831",
           "languages": [
@@ -22997,6 +23299,36 @@
             "zh-hans"
           ]
         },
+        "124380": {
+          "qid": "Q142409910",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "124382": {
+          "qid": "Q142409711",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "124383": {
+          "qid": "Q142410459",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "124388": {
+          "qid": "Q142417429",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "124389": {
+          "qid": "Q142414891",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "124513": {
           "qid": "Q105702647",
           "languages": [
@@ -23105,6 +23437,36 @@
             "zh-cn"
           ]
         },
+        "127584": {
+          "qid": "Q142540266",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "127585": {
+          "qid": "Q142420565",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "127587": {
+          "qid": "Q142335074",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "127588": {
+          "qid": "Q142422094",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "127590": {
+          "qid": "Q142541122",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "127651": {
           "qid": "Q104602868",
           "languages": [
@@ -23141,10 +23503,22 @@
             "zh-hans"
           ]
         },
+        "130082": {
+          "qid": "Q142542465",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "131750": {
           "qid": "Q60649413",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "132280": {
+          "qid": "Q142540933",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -23162,6 +23536,12 @@
         },
         "133676": {
           "qid": "Q112136813",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "133678": {
+          "qid": "Q112136810",
           "languages": [
             "zh-hans"
           ]
@@ -23314,6 +23694,12 @@
             "zh-hans"
           ]
         },
+        "154584": {
+          "qid": "Q142269662",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "160246": {
           "qid": "Q87718894",
           "languages": [
@@ -23390,6 +23776,12 @@
           "qid": "Q106949437",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "172683": {
+          "qid": "Q130756785",
+          "languages": [
+            "zh-hans"
           ]
         },
         "172759": {
@@ -23552,6 +23944,19 @@
             "zh-hans"
           ]
         },
+        "191665": {
+          "qid": "Q118153805",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "192783": {
+          "qid": "Q142189581",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "193218": {
           "qid": "Q124300970",
           "languages": [
@@ -23562,6 +23967,19 @@
           "qid": "Q2745804",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "198384": {
+          "qid": "Q118521656",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "200013": {
+          "qid": "Q107263893",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
           ]
         },
         "200350": {
@@ -23604,6 +24022,18 @@
           "qid": "Q107213901",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "203317": {
+          "qid": "Q115320828",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "204374": {
+          "qid": "Q141688041",
+          "languages": [
+            "zh-hans"
           ]
         },
         "205434": {
@@ -23693,6 +24123,27 @@
         },
         "209681": {
           "qid": "Q107287683",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "209682": {
+          "qid": "Q107263929",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "209686": {
+          "qid": "Q107287615",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "209687": {
+          "qid": "Q107291847",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -23814,6 +24265,24 @@
             "zh-hans"
           ]
         },
+        "213799": {
+          "qid": "Q106776347",
+          "languages": [
+            "zh-cn"
+          ]
+        },
+        "213800": {
+          "qid": "Q106776346",
+          "languages": [
+            "zh-cn"
+          ]
+        },
+        "214515": {
+          "qid": "Q142270029",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "219734": {
           "qid": "Q122781845",
           "languages": [
@@ -23835,6 +24304,25 @@
         "223350": {
           "qid": "Q120248687",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "230873": {
+          "qid": "Q127686278",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "230877": {
+          "qid": "Q127686279",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "233410": {
+          "qid": "Q107618618",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -24033,6 +24521,12 @@
             "zh-cn"
           ]
         },
+        "276358": {
+          "qid": "Q142083870",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "279505": {
           "qid": "Q113090125",
           "languages": [
@@ -24097,6 +24591,12 @@
           "qid": "Q125930213",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "284954": {
+          "qid": "Q143052827",
+          "languages": [
+            "zh-hans"
           ]
         },
         "286400": {
@@ -24360,6 +24860,12 @@
             "zh-cn"
           ]
         },
+        "309164": {
+          "qid": "Q123361874",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "311897": {
           "qid": "Q105597756",
           "languages": [
@@ -24405,6 +24911,12 @@
         },
         "315338": {
           "qid": "Q138819038",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "315735": {
+          "qid": "Q136526527",
           "languages": [
             "zh-hans"
           ]
@@ -24513,6 +25025,42 @@
         },
         "344566": {
           "qid": "Q134317029",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "349493": {
+          "qid": "Q130122068",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "350172": {
+          "qid": "Q125688628",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "350174": {
+          "qid": "Q141687982",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "350179": {
+          "qid": "Q123516191",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "350298": {
+          "qid": "Q123510176",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "350482": {
+          "qid": "Q141678666",
           "languages": [
             "zh-hans"
           ]
@@ -24794,10 +25342,28 @@
             "zh-hans"
           ]
         },
+        "383393": {
+          "qid": "Q125120467",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "383394": {
+          "qid": "Q110677319",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "385666": {
           "qid": "Q107194952",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "386544": {
+          "qid": "Q123488014",
+          "languages": [
+            "zh-hans"
           ]
         },
         "386545": {
@@ -24867,6 +25433,12 @@
             "zh-cn"
           ]
         },
+        "395880": {
+          "qid": "Q113303360",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "402268": {
           "qid": "Q139802226",
           "languages": [
@@ -24896,22 +25468,50 @@
           "languages": [
             "zh-hans"
           ]
+        },
+        "406259": {
+          "qid": "Q140558904",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "406261": {
+          "qid": "Q141688005",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "406262": {
+          "qid": "Q136345176",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "406264": {
+          "qid": "Q142091342",
+          "languages": [
+            "zh-hans"
+          ]
         }
       },
-      "identity_sha256": "b65304704dd10874eb3db6ec68b28a41b049bce8f1520f2b7e887b68ddda9ae6",
+      "identity_sha256": "10e07b4c4861f1e99935f01ba930d5bba44ad7f829eb8fe52d6367f4a45d138a",
       "query_sha256": "206955519e71d824a6139732007d4a7718b811a2f69a3fed745366088aa73286",
       "identity_query_sha256": "034203ab8f4496c2dcc247e52445c9cf782148aecf3dc67d84304187c3424704"
     },
     "P8731": {
       "property": "P8731",
-      "fetched_at": "2026-11-05T02:01:03.367135+00:00",
-      "source_sha256": "a255f54cd7973a4cc4a35a8dc892ae09b03ac841505bec7bb96a0117c9239ce0",
+      "fetched_at": "2026-12-28T11:29:45.736173+00:00",
+      "source_sha256": "7bc2c60567f0021252355a8a6b2937f17bba1857b63ef7181b8aaa6b9b88bc7b",
       "query_limit": 50000,
-      "input_rows": 1963,
-      "identity_rows": 9121,
-      "accepted_records": 1590,
-      "conflicting_ids": [],
+      "input_rows": 2239,
+      "identity_rows": 11151,
+      "accepted_records": 1801,
+      "conflicting_ids": [
+        106064
+      ],
       "identity_conflicting_ids": [
+        106064,
+        113055,
         121033,
         147234,
         181314
@@ -24925,7 +25525,13 @@
         30776,
         30885,
         31474,
+        31713,
+        33514,
+        35230,
+        35566,
+        35573,
         37223,
+        38943,
         39699,
         39705,
         44504,
@@ -24951,18 +25557,24 @@
         101958,
         102089,
         106890,
+        109228,
+        109229,
         110949,
         112062,
+        113974,
         114019,
+        114527,
         114914,
         118333,
         120863,
+        122192,
         124187,
         126764,
         130195,
         133112,
         133362,
         135981,
+        140649,
         141262,
         145157,
         145159,
@@ -24977,9 +25589,11 @@
         151564,
         154986,
         160289,
+        163485,
         165656,
         176708,
-        176710
+        176710,
+        194664
       ],
       "conflicting_labels": [],
       "entities": {
@@ -25747,6 +26361,13 @@
             "zh-hans"
           ]
         },
+        "30593": {
+          "qid": "Q2755118",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "30596": {
           "qid": "Q1054474",
           "languages": [
@@ -25788,6 +26409,12 @@
           "qid": "Q270595",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "30624": {
+          "qid": "Q11193347",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -25890,6 +26517,12 @@
             "zh-hans"
           ]
         },
+        "30732": {
+          "qid": "Q1187997",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "30735": {
           "qid": "Q423652",
           "languages": [
@@ -25909,6 +26542,12 @@
             "zh-hans"
           ]
         },
+        "30740": {
+          "qid": "Q2058859",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "30744": {
           "qid": "Q1322197",
           "languages": [
@@ -25918,6 +26557,13 @@
         "30745": {
           "qid": "Q1197216",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "30753": {
+          "qid": "Q2703745",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -25959,6 +26605,12 @@
         },
         "30838": {
           "qid": "Q1329708",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "30845": {
+          "qid": "Q2633492",
           "languages": [
             "zh-hans"
           ]
@@ -26051,6 +26703,13 @@
             "zh-hans"
           ]
         },
+        "30905": {
+          "qid": "Q3545966",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "30908": {
           "qid": "Q537389",
           "languages": [
@@ -26065,6 +26724,12 @@
         },
         "30918": {
           "qid": "Q696961",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "30921": {
+          "qid": "Q1388243",
           "languages": [
             "zh-hans"
           ]
@@ -26148,6 +26813,12 @@
             "zh-hans"
           ]
         },
+        "30997": {
+          "qid": "Q2713260",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "31006": {
           "qid": "Q2629794",
           "languages": [
@@ -26202,6 +26873,12 @@
           "qid": "Q275956",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "31046": {
+          "qid": "Q2706418",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -26319,6 +26996,12 @@
         },
         "31208": {
           "qid": "Q987916",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "31213": {
+          "qid": "Q890189",
           "languages": [
             "zh-hans"
           ]
@@ -26452,6 +27135,12 @@
             "zh-hans"
           ]
         },
+        "31428": {
+          "qid": "Q1140901",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "31439": {
           "qid": "Q2563377",
           "languages": [
@@ -26490,6 +27179,12 @@
         },
         "31499": {
           "qid": "Q710578",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "31501": {
+          "qid": "Q1000500",
           "languages": [
             "zh-hans"
           ]
@@ -26555,6 +27250,12 @@
             "zh-hans"
           ]
         },
+        "31608": {
+          "qid": "Q2632121",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "31631": {
           "qid": "Q626947",
           "languages": [
@@ -26597,6 +27298,12 @@
             "zh-hans"
           ]
         },
+        "31677": {
+          "qid": "Q2478890",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "31687": {
           "qid": "Q494932",
           "languages": [
@@ -26621,6 +27328,13 @@
             "zh-hans"
           ]
         },
+        "31723": {
+          "qid": "Q939587",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "31728": {
           "qid": "Q2234128",
           "languages": [
@@ -26629,6 +27343,12 @@
         },
         "31735": {
           "qid": "Q1152489",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "31741": {
+          "qid": "Q2539442",
           "languages": [
             "zh-hans"
           ]
@@ -26663,6 +27383,12 @@
             "zh-hans"
           ]
         },
+        "31798": {
+          "qid": "Q3274114",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "31804": {
           "qid": "Q113329",
           "languages": [
@@ -26678,6 +27404,12 @@
         },
         "31832": {
           "qid": "Q1188879",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "31850": {
+          "qid": "Q3102690",
           "languages": [
             "zh-hans"
           ]
@@ -26719,8 +27451,34 @@
             "zh-hans"
           ]
         },
+        "31994": {
+          "qid": "Q2761155",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "32060": {
           "qid": "Q2619218",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "32109": {
+          "qid": "Q1189273",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "32114": {
+          "qid": "Q1422086",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "32146": {
+          "qid": "Q987853",
           "languages": [
             "zh-hans"
           ]
@@ -26773,6 +27531,13 @@
             "zh-hans"
           ]
         },
+        "32704": {
+          "qid": "Q3223612",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "32720": {
           "qid": "Q711932",
           "languages": [
@@ -26812,6 +27577,18 @@
         },
         "32924": {
           "qid": "Q1192726",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "32949": {
+          "qid": "Q5231337",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "32961": {
+          "qid": "Q3474004",
           "languages": [
             "zh-hans"
           ]
@@ -26877,8 +27654,20 @@
             "zh-hans"
           ]
         },
+        "33083": {
+          "qid": "Q498992",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "33097": {
           "qid": "Q2511557",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "33099": {
+          "qid": "Q2624866",
           "languages": [
             "zh-hans"
           ]
@@ -26914,8 +27703,20 @@
             "zh-hans"
           ]
         },
+        "33238": {
+          "qid": "Q2112165",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "33274": {
           "qid": "Q2540212",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "33316": {
+          "qid": "Q2761182",
           "languages": [
             "zh-hans"
           ]
@@ -26932,6 +27733,18 @@
             "zh-hans"
           ]
         },
+        "33408": {
+          "qid": "Q2633525",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "33446": {
+          "qid": "Q995475",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "33468": {
           "qid": "Q1070567",
           "languages": [
@@ -26940,6 +27753,12 @@
         },
         "33474": {
           "qid": "Q484955",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "33485": {
+          "qid": "Q847647",
           "languages": [
             "zh-hans"
           ]
@@ -27013,6 +27832,12 @@
         },
         "33731": {
           "qid": "Q1045045",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "33778": {
+          "qid": "Q950444",
           "languages": [
             "zh-hans"
           ]
@@ -27097,6 +27922,30 @@
             "zh-hans"
           ]
         },
+        "34031": {
+          "qid": "Q4184210",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34077": {
+          "qid": "Q1022037",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34080": {
+          "qid": "Q1374301",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34093": {
+          "qid": "Q8190588",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "34096": {
           "qid": "Q496643",
           "languages": [
@@ -27105,6 +27954,12 @@
         },
         "34116": {
           "qid": "Q714398",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34145": {
+          "qid": "Q2635477",
           "languages": [
             "zh-hans"
           ]
@@ -27140,14 +27995,45 @@
             "zh-hans"
           ]
         },
+        "34243": {
+          "qid": "Q6134987",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "34244": {
           "qid": "Q2482065",
           "languages": [
             "zh-hans"
           ]
         },
+        "34254": {
+          "qid": "Q5994892",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "34258": {
+          "qid": "Q702493",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34269": {
+          "qid": "Q3269889",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "34328": {
           "qid": "Q1314527",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "34374": {
+          "qid": "Q1075175",
           "languages": [
             "zh-hans"
           ]
@@ -27207,6 +28093,13 @@
             "zh-hans"
           ]
         },
+        "34614": {
+          "qid": "Q576823",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "34617": {
           "qid": "Q3048534",
           "languages": [
@@ -27243,8 +28136,20 @@
             "zh-hans"
           ]
         },
+        "35098": {
+          "qid": "Q986192",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "35115": {
           "qid": "Q393501",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "35192": {
+          "qid": "Q841711",
           "languages": [
             "zh-hans"
           ]
@@ -27314,6 +28219,12 @@
           "qid": "Q326666",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "35602": {
+          "qid": "Q903394",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -27390,10 +28301,22 @@
             "zh-hans"
           ]
         },
+        "35764": {
+          "qid": "Q999291",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "35806": {
           "qid": "Q1026931",
           "languages": [
             "zh-hans"
+          ]
+        },
+        "35846": {
+          "qid": "Q895987",
+          "languages": [
+            "zh-cn"
           ]
         },
         "35854": {
@@ -27426,6 +28349,12 @@
             "zh-hans"
           ]
         },
+        "36238": {
+          "qid": "Q5237084",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "36324": {
           "qid": "Q485111",
           "languages": [
@@ -27451,6 +28380,12 @@
             "zh-cn"
           ]
         },
+        "36910": {
+          "qid": "Q994497",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "36979": {
           "qid": "Q483570",
           "languages": [
@@ -27459,6 +28394,12 @@
         },
         "36986": {
           "qid": "Q705093",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "37086": {
+          "qid": "Q489409",
           "languages": [
             "zh-hans"
           ]
@@ -27511,8 +28452,27 @@
             "zh-hans"
           ]
         },
+        "37366": {
+          "qid": "Q5229834",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "37418": {
+          "qid": "Q9079119",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "37429": {
           "qid": "Q10957553",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "37446": {
+          "qid": "Q4923495",
           "languages": [
             "zh-hans"
           ]
@@ -27526,6 +28486,12 @@
         },
         "37482": {
           "qid": "Q2578794",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "37487": {
+          "qid": "Q4272655",
           "languages": [
             "zh-hans"
           ]
@@ -27580,6 +28546,12 @@
             "zh-hans"
           ]
         },
+        "37857": {
+          "qid": "Q4387462",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "37887": {
           "qid": "Q1200095",
           "languages": [
@@ -27616,6 +28588,12 @@
             "zh-hans"
           ]
         },
+        "38296": {
+          "qid": "Q4183806",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "38298": {
           "qid": "Q709673",
           "languages": [
@@ -27647,6 +28625,12 @@
             "zh-hans"
           ]
         },
+        "38593": {
+          "qid": "Q1139009",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "38600": {
           "qid": "Q717153",
           "languages": [
@@ -27671,10 +28655,28 @@
             "zh-hans"
           ]
         },
+        "38850": {
+          "qid": "Q2641649",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "38878": {
           "qid": "Q518169",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "38900": {
+          "qid": "Q3546174",
+          "languages": [
+            "zh-cn"
+          ]
+        },
+        "38930": {
+          "qid": "Q847410",
+          "languages": [
+            "zh-hans"
           ]
         },
         "38947": {
@@ -27714,6 +28716,12 @@
             "zh-hans"
           ]
         },
+        "39405": {
+          "qid": "Q838754",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "39546": {
           "qid": "Q719201",
           "languages": [
@@ -27727,6 +28735,19 @@
             "zh-hans"
           ]
         },
+        "39702": {
+          "qid": "Q5861758",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "39757": {
+          "qid": "Q1090992",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "39797": {
           "qid": "Q703578",
           "languages": [
@@ -27735,6 +28756,25 @@
         },
         "39821": {
           "qid": "Q709666",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "39848": {
+          "qid": "Q5227732",
+          "languages": [
+            "zh-cn"
+          ]
+        },
+        "39872": {
+          "qid": "Q3280431",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "39880": {
+          "qid": "Q999218",
           "languages": [
             "zh-hans"
           ]
@@ -27754,6 +28794,12 @@
         },
         "40010": {
           "qid": "Q696986",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "40016": {
+          "qid": "Q724048",
           "languages": [
             "zh-hans"
           ]
@@ -27780,6 +28826,12 @@
           "qid": "Q18985",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "40220": {
+          "qid": "Q3141397",
+          "languages": [
+            "zh-hans"
           ]
         },
         "40259": {
@@ -27825,8 +28877,20 @@
             "zh-hans"
           ]
         },
+        "40734": {
+          "qid": "Q3782959",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "40750": {
           "qid": "Q1049825",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "40798": {
+          "qid": "Q702717",
           "languages": [
             "zh-hans"
           ]
@@ -27880,6 +28944,19 @@
             "zh-hans"
           ]
         },
+        "41127": {
+          "qid": "Q845541",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "41189": {
+          "qid": "Q2354965",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "41215": {
           "qid": "Q3101028",
           "languages": [
@@ -27916,6 +28993,13 @@
             "zh-hans"
           ]
         },
+        "41493": {
+          "qid": "Q1202742",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "41593": {
           "qid": "Q881797",
           "languages": [
@@ -27947,6 +29031,12 @@
             "zh-hans"
           ]
         },
+        "41696": {
+          "qid": "Q696310",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "41767": {
           "qid": "Q1580513",
           "languages": [
@@ -27963,6 +29053,13 @@
         "41805": {
           "qid": "Q704211",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "41821": {
+          "qid": "Q2983605",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -28053,6 +29150,18 @@
             "zh-hans"
           ]
         },
+        "42385": {
+          "qid": "Q11189186",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "42386": {
+          "qid": "Q3121445",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "42565": {
           "qid": "Q171803",
           "languages": [
@@ -28074,6 +29183,12 @@
         },
         "42643": {
           "qid": "Q1315904",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "42646": {
+          "qid": "Q919258",
           "languages": [
             "zh-hans"
           ]
@@ -28258,6 +29373,12 @@
             "zh-hans"
           ]
         },
+        "44361": {
+          "qid": "Q7980763",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "44573": {
           "qid": "Q5972466",
           "languages": [
@@ -28267,6 +29388,13 @@
         "44582": {
           "qid": "Q2699283",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "44689": {
+          "qid": "Q2082672",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -28288,10 +29416,28 @@
             "zh-hans"
           ]
         },
+        "44818": {
+          "qid": "Q5363944",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "44856": {
+          "qid": "Q1059238",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "44871": {
           "qid": "Q16275139",
           "languages": [
             "zh-hans"
+          ]
+        },
+        "44901": {
+          "qid": "Q7818791",
+          "languages": [
+            "zh-cn"
           ]
         },
         "45006": {
@@ -28315,6 +29461,13 @@
         "45088": {
           "qid": "Q1013881",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "45107": {
+          "qid": "Q5364055",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -28344,6 +29497,12 @@
         },
         "45469": {
           "qid": "Q1353600",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "45530": {
+          "qid": "Q701050",
           "languages": [
             "zh-hans"
           ]
@@ -28418,6 +29577,12 @@
             "zh-hans"
           ]
         },
+        "46738": {
+          "qid": "Q1203945",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "46765": {
           "qid": "Q1058984",
           "languages": [
@@ -28486,6 +29651,13 @@
             "zh-hans"
           ]
         },
+        "47828": {
+          "qid": "Q11201882",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "47904": {
           "qid": "Q1360690",
           "languages": [
@@ -28510,6 +29682,12 @@
             "zh-hans"
           ]
         },
+        "48046": {
+          "qid": "Q1323883",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "48071": {
           "qid": "Q710983",
           "languages": [
@@ -28518,6 +29696,12 @@
         },
         "48083": {
           "qid": "Q1135110",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "48109": {
+          "qid": "Q5972118",
           "languages": [
             "zh-hans"
           ]
@@ -28558,6 +29742,12 @@
             "zh-hans"
           ]
         },
+        "48388": {
+          "qid": "Q2599591",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "48472": {
           "qid": "Q402595",
           "languages": [
@@ -28577,8 +29767,26 @@
             "zh-hans"
           ]
         },
+        "48895": {
+          "qid": "Q712742",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "48926": {
           "qid": "Q495450",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "48963": {
+          "qid": "Q847725",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "49108": {
+          "qid": "Q3267787",
           "languages": [
             "zh-hans"
           ]
@@ -28596,6 +29804,12 @@
             "zh-hans"
           ]
         },
+        "49315": {
+          "qid": "Q696630",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "49348": {
           "qid": "Q385161",
           "languages": [
@@ -28608,10 +29822,23 @@
             "zh-hans"
           ]
         },
+        "49555": {
+          "qid": "Q2759728",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "49563": {
           "qid": "Q401287",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "49634": {
+          "qid": "Q1092266",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -28621,9 +29848,29 @@
             "zh-hans"
           ]
         },
+        "49863": {
+          "qid": "Q5364079",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "50130": {
+          "qid": "Q4923792",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "50147": {
           "qid": "Q483566",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "50173": {
+          "qid": "Q5955045",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -28636,6 +29883,12 @@
         },
         "50268": {
           "qid": "Q618976",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "50381": {
+          "qid": "Q2542211",
           "languages": [
             "zh-hans"
           ]
@@ -28698,6 +29951,12 @@
         },
         "51132": {
           "qid": "Q5358259",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "51157": {
+          "qid": "Q1438768",
           "languages": [
             "zh-hans"
           ]
@@ -28781,6 +30040,12 @@
             "zh-hans"
           ]
         },
+        "52290": {
+          "qid": "Q4403395",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "52504": {
           "qid": "Q1316315",
           "languages": [
@@ -28813,6 +30078,12 @@
         },
         "52707": {
           "qid": "Q2352575",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "52910": {
+          "qid": "Q707964",
           "languages": [
             "zh-hans"
           ]
@@ -28908,6 +30179,12 @@
         },
         "53529": {
           "qid": "Q11318234",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "53659": {
+          "qid": "Q4183963",
           "languages": [
             "zh-hans"
           ]
@@ -29063,6 +30340,13 @@
             "zh-hans"
           ]
         },
+        "55165": {
+          "qid": "Q10855143",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "55197": {
           "qid": "Q484435",
           "languages": [
@@ -29075,10 +30359,22 @@
             "zh-hans"
           ]
         },
+        "55322": {
+          "qid": "Q113187336",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "55588": {
           "qid": "Q22099091",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "55592": {
+          "qid": "Q712152",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -29096,6 +30392,20 @@
         },
         "55878": {
           "qid": "Q106839534",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "55925": {
+          "qid": "Q141944148",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "55926": {
+          "qid": "Q141944117",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -29218,6 +30528,13 @@
             "zh-hans"
           ]
         },
+        "58751": {
+          "qid": "Q17229899",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "59117": {
           "qid": "Q137002",
           "languages": [
@@ -29247,6 +30564,12 @@
           "qid": "Q135694",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "60575": {
+          "qid": "Q1211572",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -29281,6 +30604,19 @@
             "zh-hans"
           ]
         },
+        "62831": {
+          "qid": "Q10855446",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "63623": {
+          "qid": "Q5131737",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "63671": {
           "qid": "Q493220",
           "languages": [
@@ -29290,6 +30626,13 @@
         "64127": {
           "qid": "Q5357270",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "64169": {
+          "qid": "Q7046197",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -29323,6 +30666,12 @@
           "qid": "Q1339165",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "65695": {
+          "qid": "Q2699660",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -29416,6 +30765,12 @@
             "zh-hans"
           ]
         },
+        "70019": {
+          "qid": "Q8141549",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "70171": {
           "qid": "Q217982",
           "languages": [
@@ -29447,10 +30802,23 @@
             "zh-hans"
           ]
         },
+        "72043": {
+          "qid": "Q11278701",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "72161": {
           "qid": "Q3599914",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "72177": {
+          "qid": "Q7993489",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -29491,6 +30859,12 @@
             "zh-hans"
           ]
         },
+        "73525": {
+          "qid": "Q11275055",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "73913": {
           "qid": "Q10957142",
           "languages": [
@@ -29524,6 +30898,12 @@
             "zh-hans"
           ]
         },
+        "75275": {
+          "qid": "Q16255700",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "75855": {
           "qid": "Q185012",
           "languages": [
@@ -29532,6 +30912,13 @@
         },
         "75970": {
           "qid": "Q184667",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "76008": {
+          "qid": "Q11228351",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -29729,6 +31116,13 @@
             "zh-hans"
           ]
         },
+        "85216": {
+          "qid": "Q29514008",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "85217": {
           "qid": "Q123016655",
           "languages": [
@@ -29898,6 +31292,13 @@
             "zh-hans"
           ]
         },
+        "85986": {
+          "qid": "Q136688019",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "86014": {
           "qid": "Q11610940",
           "languages": [
@@ -30056,6 +31457,12 @@
             "zh-hans"
           ]
         },
+        "86408": {
+          "qid": "Q17226983",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "86411": {
           "qid": "Q17217299",
           "languages": [
@@ -30065,6 +31472,13 @@
         "86432": {
           "qid": "Q116246445",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "86452": {
+          "qid": "Q55539782",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -30260,6 +31674,13 @@
             "zh-hans"
           ]
         },
+        "87294": {
+          "qid": "Q24866225",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "87307": {
           "qid": "Q17216940",
           "languages": [
@@ -30319,6 +31740,13 @@
         "87932": {
           "qid": "Q17218338",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "88079": {
+          "qid": "Q3210557",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -30389,6 +31817,18 @@
             "zh-hans"
           ]
         },
+        "89773": {
+          "qid": "Q11280595",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "90067": {
+          "qid": "Q492623",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "90130": {
           "qid": "Q492683",
           "languages": [
@@ -30425,6 +31865,19 @@
             "zh-hans"
           ]
         },
+        "91727": {
+          "qid": "Q17230221",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "91766": {
+          "qid": "Q8193809",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "91893": {
           "qid": "Q17388958",
           "languages": [
@@ -30440,6 +31893,13 @@
         "91941": {
           "qid": "Q624126",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "92200": {
+          "qid": "Q11237135",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -30493,6 +31953,12 @@
             "zh-hans"
           ]
         },
+        "94418": {
+          "qid": "Q11229651",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "94846": {
           "qid": "Q24037335",
           "languages": [
@@ -30524,8 +31990,21 @@
             "zh-hans"
           ]
         },
+        "95579": {
+          "qid": "Q65273479",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "95706": {
           "qid": "Q21019252",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "95859": {
+          "qid": "Q11340099",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -30534,6 +32013,13 @@
         "95888": {
           "qid": "Q11394694",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "95902": {
+          "qid": "Q24868245",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -30552,6 +32038,13 @@
         "96366": {
           "qid": "Q24863019",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "96456": {
+          "qid": "Q28683409",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -30575,11 +32068,23 @@
             "zh-hans"
           ]
         },
+        "96742": {
+          "qid": "Q11606935",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "96754": {
           "qid": "Q24899743",
           "languages": [
             "zh-cn",
             "zh-hans"
+          ]
+        },
+        "96763": {
+          "qid": "Q3926043",
+          "languages": [
+            "zh-cn"
           ]
         },
         "96767": {
@@ -30685,6 +32190,13 @@
         },
         "98140": {
           "qid": "Q48745718",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "98260": {
+          "qid": "Q11259822",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -30819,6 +32331,12 @@
         },
         "99350": {
           "qid": "Q28684800",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "99365": {
+          "qid": "Q48746243",
           "languages": [
             "zh-hans"
           ]
@@ -30974,6 +32492,12 @@
             "zh-hans"
           ]
         },
+        "100395": {
+          "qid": "Q22126075",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "100476": {
           "qid": "Q101079461",
           "languages": [
@@ -30994,6 +32518,12 @@
         },
         "100936": {
           "qid": "Q48758953",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "100999": {
+          "qid": "Q117841927",
           "languages": [
             "zh-hans"
           ]
@@ -31022,6 +32552,12 @@
             "zh-cn"
           ]
         },
+        "101255": {
+          "qid": "Q98961729",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "101315": {
           "qid": "Q106647363",
           "languages": [
@@ -31033,6 +32569,12 @@
           "qid": "Q139913903",
           "languages": [
             "zh-hans"
+          ]
+        },
+        "101417": {
+          "qid": "Q30932743",
+          "languages": [
+            "zh-cn"
           ]
         },
         "101468": {
@@ -31248,6 +32790,13 @@
             "zh-hans"
           ]
         },
+        "103995": {
+          "qid": "Q97236326",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "104045": {
           "qid": "Q60990974",
           "languages": [
@@ -31328,6 +32877,13 @@
             "zh-hans"
           ]
         },
+        "104978": {
+          "qid": "Q49747100",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "105094": {
           "qid": "Q65266797",
           "languages": [
@@ -31352,6 +32908,12 @@
           "qid": "Q126086643",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "105338": {
+          "qid": "Q130996852",
+          "languages": [
+            "zh-hans"
           ]
         },
         "105393": {
@@ -31433,12 +32995,6 @@
             "zh-hans"
           ]
         },
-        "106064": {
-          "qid": "Q85337200",
-          "languages": [
-            "zh-hans"
-          ]
-        },
         "106102": {
           "qid": "Q63411269",
           "languages": [
@@ -31449,6 +33005,19 @@
         "106181": {
           "qid": "Q60989446",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "106218": {
+          "qid": "Q143085086",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "106260": {
+          "qid": "Q139568623",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -31772,6 +33341,13 @@
             "zh-hans"
           ]
         },
+        "109836": {
+          "qid": "Q1321785",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "109900": {
           "qid": "Q130305468",
           "languages": [
@@ -31889,6 +33465,12 @@
             "zh-hans"
           ]
         },
+        "111711": {
+          "qid": "Q120402151",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "111764": {
           "qid": "Q134711807",
           "languages": [
@@ -31898,6 +33480,12 @@
         },
         "111799": {
           "qid": "Q109546976",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "111848": {
+          "qid": "Q143046839",
           "languages": [
             "zh-hans"
           ]
@@ -31964,6 +33552,12 @@
             "zh-hans"
           ]
         },
+        "112830": {
+          "qid": "Q102124846",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "112981": {
           "qid": "Q102249010",
           "languages": [
@@ -31993,6 +33587,12 @@
           "qid": "Q106316762",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "113399": {
+          "qid": "Q97590203",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -32046,6 +33646,12 @@
             "zh-hans"
           ]
         },
+        "114203": {
+          "qid": "Q123532120",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "114430": {
           "qid": "Q115812198",
           "languages": [
@@ -32076,6 +33682,12 @@
             "zh-hans"
           ]
         },
+        "114976": {
+          "qid": "Q142027880",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "115432": {
           "qid": "Q125029807",
           "languages": [
@@ -32089,7 +33701,7 @@
             "zh-hans"
           ]
         },
-        "115979": {
+        "115980": {
           "qid": "Q111744173",
           "languages": [
             "zh-hans"
@@ -32155,6 +33767,12 @@
           "qid": "Q46996408",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "116799": {
+          "qid": "Q130305467",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -32273,6 +33891,13 @@
             "zh-hans"
           ]
         },
+        "118209": {
+          "qid": "Q28691603",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "118367": {
           "qid": "Q97627794",
           "languages": [
@@ -32342,6 +33967,12 @@
             "zh-hans"
           ]
         },
+        "119351": {
+          "qid": "Q137122813",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "119352": {
           "qid": "Q105627715",
           "languages": [
@@ -32362,6 +33993,18 @@
         },
         "119506": {
           "qid": "Q116030695",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "119690": {
+          "qid": "Q125857117",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "119704": {
+          "qid": "Q125857116",
           "languages": [
             "zh-hans"
           ]
@@ -32436,8 +34079,20 @@
             "zh-hans"
           ]
         },
+        "120980": {
+          "qid": "Q140329629",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "121460": {
           "qid": "Q98681622",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "121541": {
+          "qid": "Q98083100",
           "languages": [
             "zh-hans"
           ]
@@ -32482,12 +34137,6 @@
         },
         "122117": {
           "qid": "Q111948550",
-          "languages": [
-            "zh-hans"
-          ]
-        },
-        "122192": {
-          "qid": "Q104709894",
           "languages": [
             "zh-hans"
           ]
@@ -32668,6 +34317,12 @@
             "zh-hans"
           ]
         },
+        "124710": {
+          "qid": "Q5361829",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "124758": {
           "qid": "Q130027447",
           "languages": [
@@ -32737,6 +34392,12 @@
             "zh-hans"
           ]
         },
+        "126273": {
+          "qid": "Q129149844",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "126297": {
           "qid": "Q134982735",
           "languages": [
@@ -32770,6 +34431,12 @@
         },
         "126849": {
           "qid": "Q106656188",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "127010": {
+          "qid": "Q120336511",
           "languages": [
             "zh-hans"
           ]
@@ -32871,6 +34538,20 @@
             "zh-hans"
           ]
         },
+        "128518": {
+          "qid": "Q130748785",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "128799": {
+          "qid": "Q130474871",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "128801": {
           "qid": "Q133263150",
           "languages": [
@@ -32937,8 +34618,28 @@
             "zh-hans"
           ]
         },
+        "130045": {
+          "qid": "Q124053673",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "130320": {
           "qid": "Q60986999",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "130624": {
+          "qid": "Q136688001",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "130668": {
+          "qid": "Q142231241",
           "languages": [
             "zh-hans"
           ]
@@ -32979,6 +34680,12 @@
             "zh-hans"
           ]
         },
+        "130833": {
+          "qid": "Q127506288",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "130965": {
           "qid": "Q111726913",
           "languages": [
@@ -32995,6 +34702,13 @@
         "131140": {
           "qid": "Q135208555",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "131253": {
+          "qid": "Q97009649",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -33207,6 +34921,12 @@
             "zh-hans"
           ]
         },
+        "135822": {
+          "qid": "Q131228047",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "135827": {
           "qid": "Q120336453",
           "languages": [
@@ -33233,6 +34953,19 @@
             "zh-hans"
           ]
         },
+        "136271": {
+          "qid": "Q141824368",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "136498": {
+          "qid": "Q120336473",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "136508": {
           "qid": "Q114612973",
           "languages": [
@@ -33244,6 +34977,12 @@
           "qid": "Q137727342",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "136709": {
+          "qid": "Q1054866",
+          "languages": [
+            "zh-hans"
           ]
         },
         "136853": {
@@ -33279,6 +35018,18 @@
         },
         "137428": {
           "qid": "Q112181576",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "137472": {
+          "qid": "Q3271531",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "137496": {
+          "qid": "Q143167739",
           "languages": [
             "zh-hans"
           ]
@@ -33408,6 +35159,12 @@
             "zh-hans"
           ]
         },
+        "138817": {
+          "qid": "Q111170555",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "138883": {
           "qid": "Q116865404",
           "languages": [
@@ -33470,6 +35227,20 @@
             "zh-hans"
           ]
         },
+        "140006": {
+          "qid": "Q11326810",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "140407": {
+          "qid": "Q142307173",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "140482": {
           "qid": "Q113549301",
           "languages": [
@@ -33481,6 +35252,12 @@
           "qid": "Q116825658",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "140855": {
+          "qid": "Q106093778",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -33534,6 +35311,12 @@
             "zh-hans"
           ]
         },
+        "142315": {
+          "qid": "Q837496",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "142352": {
           "qid": "Q140360909",
           "languages": [
@@ -33549,6 +35332,18 @@
         },
         "142687": {
           "qid": "Q115496820",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "142688": {
+          "qid": "Q130297478",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "142779": {
+          "qid": "Q700320",
           "languages": [
             "zh-hans"
           ]
@@ -33622,6 +35417,12 @@
           "qid": "Q131722399",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "144073": {
+          "qid": "Q130600178",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -33706,6 +35507,13 @@
         "145960": {
           "qid": "Q128580039",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "146020": {
+          "qid": "Q4185904",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -33805,6 +35613,13 @@
         },
         "148311": {
           "qid": "Q120336497",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "148439": {
+          "qid": "Q124005523",
           "languages": [
             "zh-cn",
             "zh-hans"
@@ -34015,6 +35830,12 @@
             "zh-hans"
           ]
         },
+        "154981": {
+          "qid": "Q122329476",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "155090": {
           "qid": "Q115188748",
           "languages": [
@@ -34025,6 +35846,13 @@
         "155603": {
           "qid": "Q140935567",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "155630": {
+          "qid": "Q11587475",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -34080,6 +35908,12 @@
             "zh-hans"
           ]
         },
+        "156914": {
+          "qid": "Q125843801",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "156935": {
           "qid": "Q116180537",
           "languages": [
@@ -34088,6 +35922,12 @@
         },
         "157128": {
           "qid": "Q117156949",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "157491": {
+          "qid": "Q125457949",
           "languages": [
             "zh-hans"
           ]
@@ -34368,6 +36208,19 @@
             "zh-hans"
           ]
         },
+        "165162": {
+          "qid": "Q141611687",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "165565": {
+          "qid": "Q168189",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "165868": {
           "qid": "Q127162621",
           "languages": [
@@ -34435,6 +36288,12 @@
             "zh-hans"
           ]
         },
+        "169148": {
+          "qid": "Q142071486",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "169272": {
           "qid": "Q124496857",
           "languages": [
@@ -34497,6 +36356,13 @@
             "zh-hans"
           ]
         },
+        "172091": {
+          "qid": "Q130297464",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "172166": {
           "qid": "Q136344941",
           "languages": [
@@ -34535,6 +36401,12 @@
           "qid": "Q134443516",
           "languages": [
             "zh-cn",
+            "zh-hans"
+          ]
+        },
+        "173304": {
+          "qid": "Q142354874",
+          "languages": [
             "zh-hans"
           ]
         },
@@ -34687,6 +36559,18 @@
             "zh-hans"
           ]
         },
+        "180541": {
+          "qid": "Q141201863",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "180890": {
+          "qid": "Q141457135",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "180891": {
           "qid": "Q140332925",
           "languages": [
@@ -34697,6 +36581,12 @@
           "qid": "Q137576578",
           "languages": [
             "zh-cn"
+          ]
+        },
+        "181656": {
+          "qid": "Q130349458",
+          "languages": [
+            "zh-hans"
           ]
         },
         "182062": {
@@ -34768,8 +36658,20 @@
             "zh-hans"
           ]
         },
+        "187164": {
+          "qid": "Q2276283",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "188073": {
           "qid": "Q140360618",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "188155": {
+          "qid": "Q142071568",
           "languages": [
             "zh-hans"
           ]
@@ -34805,9 +36707,23 @@
             "zh-hans"
           ]
         },
+        "193466": {
+          "qid": "Q126684852",
+          "languages": [
+            "zh-cn",
+            "zh-hans"
+          ]
+        },
         "194523": {
           "qid": "Q140332028",
           "languages": [
+            "zh-hans"
+          ]
+        },
+        "194685": {
+          "qid": "Q15903099",
+          "languages": [
+            "zh-cn",
             "zh-hans"
           ]
         },
@@ -34831,6 +36747,12 @@
         },
         "197550": {
           "qid": "Q140360696",
+          "languages": [
+            "zh-hans"
+          ]
+        },
+        "198459": {
+          "qid": "Q142071494",
           "languages": [
             "zh-hans"
           ]
@@ -34873,6 +36795,12 @@
             "zh-hans"
           ]
         },
+        "203065": {
+          "qid": "Q11340760",
+          "languages": [
+            "zh-cn"
+          ]
+        },
         "204974": {
           "qid": "Q140354442",
           "languages": [
@@ -34885,23 +36813,35 @@
             "zh-hans"
           ]
         },
+        "206042": {
+          "qid": "Q142071490",
+          "languages": [
+            "zh-hans"
+          ]
+        },
         "219135": {
           "qid": "Q141944164",
           "languages": [
             "zh-cn",
             "zh-hans"
           ]
+        },
+        "219291": {
+          "qid": "Q141966346",
+          "languages": [
+            "zh-cn"
+          ]
         }
       },
-      "identity_sha256": "5f2af0a59c7c3d6cd785e2dcd7c4b31172f36039b22700e3ea8027071704efb5",
+      "identity_sha256": "2179831b9bba2705efd29a26dda16f503b55c592b2292c09762adaf9151ff978",
       "query_sha256": "0a5da1278f8c126a0bd5f694f14516ac341739586f692715284eb8bb500b94aa",
       "identity_query_sha256": "cd40917a0e901b6cfc12e168b63c30fc00e9ccb1aa15bbe8713f6a2d9d975e2a"
     },
     "soruly": {
-      "accepted_aliases": 8683,
-      "new_searchable_ids": 3117,
-      "known_types": 5649,
-      "unknown_types": 3034,
+      "accepted_aliases": 8712,
+      "new_searchable_ids": 3062,
+      "known_types": 5738,
+      "unknown_types": 2974,
       "excluded_ids": [
         21,
         93,
